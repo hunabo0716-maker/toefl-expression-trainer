@@ -52,6 +52,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { background: var(--bg); }
 body { margin: 0; min-height: 100dvh; background: var(--bg); color: var(--ink); line-height: 1.5; overflow-wrap: break-word; }
 body.is-practicing, body:has(.detail-dialog[open]) { overflow: hidden; }
@@ -138,6 +139,27 @@ h3 { font-size: 1.03rem; }
 .tag { display: inline-flex; align-items: center; max-width: 100%; border-radius: 999px; background: var(--surface-2); padding: 4px 10px; font-size: .74rem; font-weight: 700; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
 .tag.priority { flex: none; color: #7b482a; background: #f6e2cf; }
 :root[data-theme="dark"] .tag.priority { color: #ffbf98; background: #432c20; }
+.tag.pending { flex: none; color: var(--warm-ink); background: var(--warm-strong); }
+.tag-group { display: inline-flex; gap: 6px; flex: none; }
+
+/* Today: one obvious start button, then 2×2 optional extra practice */
+.hero-start { min-height: 56px; font-size: 1.05rem; }
+.mode-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.mode-card {
+  min-width: 0; min-height: 104px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  text-align: left; padding: 14px; border-radius: var(--radius-md);
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  transition: transform .12s ease, border-color .15s ease;
+}
+.mode-card strong { font-size: 1rem; }
+.mode-card .small { line-height: 1.4; }
+.mode-count { margin-top: auto; padding-top: 6px; font-size: .82rem; font-weight: 750; color: var(--accent); }
+.mode-card:disabled { cursor: not-allowed; background: var(--surface-2); color: var(--muted); }
+.mode-card:disabled .mode-count { color: var(--muted); font-weight: 650; }
+.mode-card:not(:disabled):active { transform: scale(.98); }
+@media (hover: hover) and (pointer: fine) {
+  .mode-card:not(:disabled):hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+}
 .kbd { display: none; min-width: 1.5em; padding: 0 .35em; border: 1px solid currentColor; border-radius: 6px; font-size: .72rem; line-height: 1.5; opacity: .7; }
 .kbd-hint { display: none; margin: 10px 0 0; text-align: center; }
 @media (hover: hover) and (pointer: fine) {
@@ -187,6 +209,9 @@ textarea { resize: vertical; min-height: 112px; line-height: 1.5; }
   display: flex; flex-direction: column; justify-content: center;
 }
 .practice-card > :last-child { margin-bottom: 0; }
+.practice-badge { margin: -4px 0 0; align-self: center; max-width: 100%; text-align: center; border-radius: 999px; padding: 5px 12px; font-size: .78rem; font-weight: 700; color: var(--muted); background: var(--surface-2); }
+.speak-example { align-self: flex-start; min-height: 44px; padding: 8px 14px; font-size: .88rem; font-weight: 650; color: var(--muted); }
+.rating-note { margin: 8px 0 0; text-align: center; color: var(--danger); }
 .practice-kicker { color: var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .06em; margin-bottom: 10px; }
 .practice-prompt { color: var(--muted); margin-bottom: 8px; }
 .practice-term { font-family: ui-serif, Georgia, serif; font-size: clamp(1.8rem, 8vw, 3rem); line-height: 1.15; letter-spacing: -.03em; overflow-wrap: anywhere; hyphens: manual; margin-bottom: 14px; }
@@ -214,6 +239,7 @@ textarea { resize: vertical; min-height: 112px; line-height: 1.5; }
 .practice-actions:empty { display: none; }
 .rating-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .rating-grid .button { padding-inline: 6px; min-height: 54px; }
+.rating-grid .button:disabled { opacity: .35; }
 .rating-grid [data-rating="forgot"] { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 45%, var(--line)); }
 .checklist { display: grid; gap: 10px; margin: 15px 0; }
 .checkitem { display: flex; gap: 12px; align-items: flex-start; min-height: var(--tap); padding: 11px 12px; border: 1px solid var(--line); border-radius: 13px; cursor: pointer; }
@@ -266,7 +292,7 @@ body.is-practicing .toast { bottom: auto; top: calc(var(--safe-top) + 66px); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .001ms !important; animation-duration: .001ms !important; }
-  .button:active, .option:active, .library-item:active, .nav-item:active { transform: none !important; }
+  .button:active, .option:active, .library-item:active, .nav-item:active, .mode-card:active { transform: none !important; }
 }
 
 @media (forced-colors: active) {

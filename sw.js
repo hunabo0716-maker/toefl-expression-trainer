@@ -1,9 +1,9 @@
-const CACHE = "toefl-expression-v4-7";
+const CACHE = "toefl-expression-v4-8";
 const CORE = [
   "./",
   "index.html",
-  "styles.css?v=6",
-  "app.js?v=7",
+  "styles.css?v=7",
+  "app.js?v=8",
   "data.js?v=5",
   "manifest.webmanifest",
   "icons/icon.svg",

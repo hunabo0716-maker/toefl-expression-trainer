@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="TOEFL 2026 高频与高价值词汇表达的主动回忆与产出练习。" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="TOEFL 表达" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="styles.css?v=6" />
+    <title>TOEFL 表达训练</title>
+  </head>
+  <body>
+    <div id="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">共同认可版 v4 · 348 条</p>
+          <h1 id="page-title">今日</h1>
+        </div>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="深色模式" aria-pressed="false">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+
+      <nav class="bottom-nav" aria-label="主要导航">
+        <button type="button" data-route="today" class="nav-item active" aria-current="page">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 10.8 12 3.5l8.5 7.3v8.7a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1z" /></svg><span>今日</span>
+        </button>
+        <button type="button" data-route="library" class="nav-item">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4.5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1Zm3 4h8M8 12h8m-8 3.5h5" /></svg><span>词库</span>
+        </button>
+        <button type="button" data-route="saved" class="nav-item">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 5.8a5 5 0 0 0-7.1 0L12 6.9l-1.1-1.1a5 5 0 0 0-7.1 7.1L12 21l8.2-8.1a5 5 0 0 0 0-7.1Z" /></svg><span>难点</span>
+        </button>
+        <button type="button" data-route="me" class="nav-item">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5" /><path d="M5.5 20a6.5 6.5 0 0 1 13 0" /></svg><span>我的</span>
+        </button>
+      </nav>
+    </div>
+
+    <div id="practice-layer" class="practice-layer" role="dialog" aria-modal="true" aria-label="练习" hidden></div>
+    <dialog id="detail-dialog" class="detail-dialog"></dialog>
+    <div id="live-region" class="sr-only" aria-live="polite"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="data.js?v=5"></script>
+    <script src="app.js?v=7" defer></script>
+  </body>
+</html>

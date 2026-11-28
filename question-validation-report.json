@@ -1,0 +1,6913 @@
+{
+  "source": "TOEFL2026_高频与高价值词汇表达_共同认可版v4_单词卡.csv",
+  "version": "v4",
+  "rows": 348,
+  "fields": 14,
+  "emptyRequiredFields": 0,
+  "duplicateIds": 0,
+  "generated": {
+    "typed": 30,
+    "cloze": 203,
+    "meaningChoice": 348,
+    "functionChoice": 265,
+    "productionTemplates": 33
+  },
+  "failuresByExercise": {
+    "cloze": 145,
+    "mcqFunction": 83
+  },
+  "failuresByCode": {
+    "CLOZE_NO_ALT_MATCH": 145,
+    "MCQ_FUNC_NOT_ELIGIBLE": 83
+  },
+  "records": [
+    {
+      "id": "E001",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E002",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E003",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E004",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E005",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E006",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E007",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E008",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E009",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E010",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E011",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E012",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E013",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E014",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E015",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E016",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E017",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E018",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E019",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E020",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E021",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E022",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E023",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E024",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E025",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E026",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E027",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E028",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E029",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E030",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E031",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E032",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E033",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E034",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E035",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E036",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E037",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E038",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E039",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E040",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E041",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E042",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E043",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E044",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E045",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E046",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E047",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E048",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E049",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E050",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E051",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E052",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E053",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E054",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E055",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E056",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E057",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E058",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E059",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E060",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E061",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E062",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E063",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E064",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E065",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E066",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E067",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E068",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E069",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E070",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E071",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E072",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E073",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E074",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E075",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E076",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E077",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E078",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E079",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E080",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E081",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E082",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E083",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E084",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E085",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E086",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E087",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E088",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E089",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E090",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E091",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E092",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E093",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E094",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "E095",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E096",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E097",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "E098",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E099",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E100",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E101",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E102",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E103",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E104",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E105",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E106",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E107",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E108",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E109",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E110",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E111",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E112",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E113",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E114",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E115",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E116",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E117",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E118",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E119",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E120",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E121",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E122",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E123",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E124",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E125",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "E126",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D001",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D002",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D003",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D004",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D005",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D006",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D007",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D008",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D009",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D010",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D011",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D012",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D013",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D014",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D015",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D016",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D017",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D018",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D019",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D020",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D021",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D022",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D023",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D024",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D025",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D026",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D027",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D028",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D029",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D030",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D031",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D032",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D033",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D034",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D035",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D036",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D037",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D038",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D039",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D040",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D041",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D042",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D043",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D044",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D045",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D046",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D047",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D048",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D049",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D050",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D051",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D052",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D053",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D054",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D055",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D056",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D057",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D058",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D059",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D060",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D061",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D062",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D063",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D064",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D065",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D066",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D067",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D068",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D069",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D070",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D071",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D072",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D073",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D074",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D075",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D076",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D077",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D078",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D079",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "D080",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D081",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "D082",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D083",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D084",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D085",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D086",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D087",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D088",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D089",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D090",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D091",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D092",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D093",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D094",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D095",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D096",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D097",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D098",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D099",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D100",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D101",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D102",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D103",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D104",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D105",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D106",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D107",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D108",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D109",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D110",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D111",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D112",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D113",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D114",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D115",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D116",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D117",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D118",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D119",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D120",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D121",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D122",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D123",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D124",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D125",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D126",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D127",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D128",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D129",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D130",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        },
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D131",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D132",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "D133",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "S001",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S002",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S003",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S004",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S005",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S006",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S007",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S008",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S009",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S010",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S011",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S012",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S013",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S014",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S015",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S016",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S017",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S018",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S019",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S020",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S021",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S022",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S025",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S026",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S027",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S028",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S029",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S030",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S031",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S032",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S033",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S034",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S035",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S036",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S037",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S038",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S039",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S040",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S041",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S042",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S043",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S044",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S045",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S046",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S047",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S048",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S049",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S050",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S051",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S052",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S053",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S054",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S055",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S056",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S057",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S058",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S059",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S060",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S061",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S062",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S063",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S064",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S065",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S066",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S067",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S068",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S069",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S070",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S071",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S072",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S073",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S074",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S075",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S076",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S077",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S078",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S079",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S080",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S081",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S082",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S083",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S084",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S085",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S086",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": []
+    },
+    {
+      "id": "S087",
+      "generated": {
+        "cloze": false,
+        "prep": false,
+        "typing": false,
+        "mcqMeaning": true,
+        "mcqFunction": true,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "cloze",
+          "code": "CLOZE_NO_ALT_MATCH",
+          "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+        }
+      ]
+    },
+    {
+      "id": "S088",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    },
+    {
+      "id": "S089",
+      "generated": {
+        "cloze": true,
+        "prep": false,
+        "typing": true,
+        "mcqMeaning": true,
+        "mcqFunction": false,
+        "errorJudge": false
+      },
+      "failures": [
+        {
+          "exercise": "mcqFunction",
+          "code": "MCQ_FUNC_NOT_ELIGIBLE",
+          "detail": "该功能不是交际功能"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": "E002",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E004",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E006",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E007",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E008",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E011",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E012",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E013",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E014",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E016",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E018",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E023",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E024",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E025",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E026",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E027",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E028",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E029",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E031",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E032",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E034",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E035",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E037",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E041",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E042",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E043",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E046",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E051",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E053",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E056",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E062",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E069",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E070",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E074",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E077",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E084",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E089",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E095",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E096",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E097",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E098",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E099",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E100",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E100",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E101",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E102",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E102",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E103",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E104",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E105",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E105",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E106",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E106",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E107",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E107",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E108",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E109",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E110",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E110",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E111",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E111",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E112",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E113",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E114",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E114",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E115",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E115",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E116",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E116",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E117",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E117",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E118",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E119",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E120",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E121",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "E121",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E122",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E123",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E124",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E125",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "E126",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D001",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D002",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D005",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D007",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D008",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D010",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D012",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D014",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D015",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D016",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D017",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D023",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D024",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D027",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D028",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D029",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D030",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D033",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D034",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D038",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D041",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D042",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D044",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D045",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D046",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D049",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D050",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D051",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D052",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D053",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D055",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D056",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D057",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D059",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D064",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D067",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D069",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D072",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D074",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D075",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D076",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D077",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D078",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D080",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D081",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D082",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D083",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D084",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D085",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D086",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D087",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D087",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D088",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D089",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D090",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D090",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D091",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D092",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D093",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D094",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D095",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D095",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D096",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D097",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D097",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D098",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D099",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D100",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D101",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D102",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D103",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D104",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D104",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D105",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D106",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D107",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D108",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D108",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D109",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D110",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D111",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D112",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D112",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D113",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D113",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D114",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D114",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D115",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D115",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D116",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D117",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D118",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D119",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D120",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D120",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D121",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D122",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D122",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D123",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D124",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D125",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D126",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D127",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D128",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D129",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D129",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D130",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "D130",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D131",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D132",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "D133",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "S003",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S004",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S007",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S015",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S022",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S023",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S025",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S026",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S027",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S032",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S033",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S034",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S035",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S037",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S039",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S040",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S041",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S043",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S045",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S047",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S049",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S052",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S054",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S059",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S060",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S061",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S062",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S064",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S066",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S071",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S079",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S082",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S084",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S087",
+      "exercise": "cloze",
+      "code": "CLOZE_NO_ALT_MATCH",
+      "detail": "固定片段未在原创例句中唯一精确出现；本版不猜测词形变化"
+    },
+    {
+      "id": "S088",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    },
+    {
+      "id": "S089",
+      "exercise": "mcqFunction",
+      "code": "MCQ_FUNC_NOT_ELIGIBLE",
+      "detail": "该功能不是交际功能"
+    }
+  ]
+}

@@ -15,6 +15,8 @@
   let route = "today";
   let session = null;
   let installPrompt = null;
+  let words21 = null; // 21天单词 module (separate data file and storage key)
+  const ROUTES = ["today", "library", "words", "saved", "me"];
 
   const defaultState = {
     version: 1,
@@ -158,13 +160,20 @@
     document.querySelector("#theme-toggle")?.setAttribute("aria-pressed", String(dark));
   }
 
-  function setRoute(next) {
-    route = next;
+  function syncNav() {
     document.querySelectorAll(".nav-item").forEach((button) => {
       const active = button.dataset.route === route;
       button.classList.toggle("active", active);
       if (active) button.setAttribute("aria-current", "page"); else button.removeAttribute("aria-current");
     });
+  }
+
+  function setRoute(next) {
+    route = ROUTES.includes(next) ? next : "today";
+    syncNav();
+    // #words etc. can be bookmarked; today keeps the bare URL.
+    const hash = route === "today" ? "" : `#${route}`;
+    if (location.hash !== hash) history.replaceState(null, "", `${location.pathname}${location.search}${hash}`);
     renderRoute();
     app.focus({ preventScroll: true });
     if (typeof window.scrollTo === "function") window.scrollTo({ top: 0, behavior: "auto" });
@@ -178,12 +187,17 @@
   }
 
   function renderRoute() {
-    const titles = { today: "今日", library: "词库", saved: "难点与收藏", me: "我的" };
+    const titles = { today: "今日", library: "表达", words: "21天单词", saved: "难点与收藏", me: "我的" };
     pageTitle.textContent = titles[route];
+    const eyebrow = document.querySelector(".topbar .eyebrow");
+    if (eyebrow) eyebrow.textContent = route === "words" ? `21 个 Unit · ${words21?.count?.toLocaleString("en-US") || "2,134"} 词 · 英文认中文` : "共同认可版 v4 · 348 条";
     if (route === "today") renderToday();
     if (route === "library") renderLibrary();
     if (route === "saved") renderSaved();
     if (route === "me") renderMe();
+    if (route === "words") {
+      if (words21) words21.render(); else app.innerHTML = `<div class="card empty">21天单词数据未加载，请联网刷新一次。</div>`;
+    }
   }
 
   function renderToday() {
@@ -208,6 +222,7 @@
           <div class="section-head"><h2 id="special-title">专项加练</h2><span class="small muted">每次 10 题 · 用于加练，不改变正式进度</span></div>
           <div class="mode-grid">${Object.keys(SPECIAL_MODES).map(modeCard).join("")}</div>
         </section>
+        ${words21 ? words21.entryCard() : ""}
         <section class="grid-2">
           <div class="card metric"><span class="metric-label">已学</span><strong class="metric-value">${current.learned.length}<small> / 348</small></strong></div>
           <div class="card metric"><span class="metric-label">真正会用</span><strong class="metric-value">${current.usable.length}</strong></div>
@@ -228,6 +243,7 @@
       </div>`;
     document.querySelector("#start-session").addEventListener("click", () => startSession());
     document.querySelectorAll("[data-special]").forEach((button) => button.addEventListener("click", () => startSpecial(button.dataset.special)));
+    document.querySelector("#w21-entry")?.addEventListener("click", () => setRoute("words"));
   }
 
   function queuePreviewRow(label, value, note) {
@@ -397,7 +413,8 @@
           <div><h2>安装与数据</h2><p class="small muted">数据仅保存在当前设备。上次备份：${escapeHtml(lastBackup)}</p></div>
           <button class="button full" id="install-app" type="button" ${isStandalone() ? "disabled" : ""}>${isStandalone() ? "已从主屏幕打开" : "安装到主屏幕"}</button>
           <div class="button-row"><button class="button secondary" id="export-data" type="button">导出备份</button><input id="import-data" class="sr-only file-input" type="file" accept="application/json,.json" /><label class="button secondary" for="import-data">导入备份</label></div>
-          <button class="button danger full" id="reset-data" type="button">清除本机进度</button>
+          <button class="button danger full" id="reset-data" type="button">清除表达进度（348 条）</button>
+          <button class="button danger full" id="reset-words21" type="button" ${words21 ? "" : "disabled"}>清除 21天单词进度</button>
           <p class="small muted">数据版本 ${escapeHtml(DATA.version)} · ${DATA.cards.length} 条。Safari 与主屏幕应用的存储可能分开，请固定从主屏幕图标进入。</p>
         </section>
       </div>`;
@@ -418,12 +435,18 @@
     document.querySelector("#export-data").addEventListener("click", exportData);
     document.querySelector("#import-data").addEventListener("change", importData);
     document.querySelector("#reset-data").addEventListener("click", () => {
-      if (!confirm("确定清除全部学习进度、收藏和设置吗？导出备份后仍可恢复。")) return;
+      if (!confirm("确定清除 348 条表达的学习进度、收藏和设置吗？21天单词不受影响。导出备份后仍可恢复。")) return;
       state = cloneDefault();
       saveState();
       applyTheme();
       renderMe();
-      showToast("本机进度已清除");
+      showToast("表达进度已清除");
+    });
+    document.querySelector("#reset-words21").addEventListener("click", () => {
+      if (!words21 || !confirm("确定清除 21天单词的全部进度和统计吗？348 条表达不受影响。导出备份后仍可恢复。")) return;
+      words21.reset();
+      renderMe();
+      showToast("21天单词进度已清除");
     });
   }
 
@@ -890,7 +913,9 @@
   function exportData() {
     state.lastBackupAt = new Date().toISOString();
     saveState();
-    const blob = new Blob([JSON.stringify({ app: "TOEFL 表达训练", dataVersion: DATA.version, exportedAt: new Date().toISOString(), state }, null, 2)], { type: "application/json" });
+    const backup = { app: "TOEFL 表达训练", dataVersion: DATA.version, exportedAt: new Date().toISOString(), state };
+    if (words21) backup.words21 = words21.exportState();
+    const blob = new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" });
     const link = document.createElement("a");
     link.href = URL.createObjectURL(blob);
     link.download = `toefl-expression-backup-${todayKey()}.json`;
@@ -905,8 +930,10 @@
     try {
       const parsed = JSON.parse(await file.text());
       if (parsed.app !== "TOEFL 表达训练" || !parsed.state?.progress) throw new Error("格式不匹配");
+      // Older backups have no words21 field: the 21天单词 progress on this device is left untouched.
+      if (parsed.words21 && words21) words21.importState(parsed.words21);
       state = { ...cloneDefault(), ...parsed.state, settings: { ...defaultState.settings, ...(parsed.state.settings || {}) } };
-      saveState(); applyTheme(); renderMe(); showToast("备份已导入");
+      saveState(); applyTheme(); renderMe(); showToast(parsed.words21 ? "备份已导入（含 21天单词）" : "备份已导入");
     } catch (error) {
       showToast(`导入失败：${error.message}`);
     }
@@ -965,7 +992,19 @@
     });
   }
   if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
-  if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+  if ("serviceWorker" in navigator) {
+    // A new release installs in the background; when it takes over a page that an older version
+    // was controlling, reload once so the phone shows the update at the same address.
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let reloading = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || reloading) return;
+      if (session || words21?.isPracticing()) { showToast("新版本已就绪，退出练习后刷新即可"); return; }
+      reloading = true;
+      location.reload();
+    });
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").then((registration) => registration.update()).catch(() => {}));
+  }
   matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => { if (state.settings.theme === "system") applyTheme(); });
   window.navigateApp = setRoute;
   window.toggleAppTheme = () => {
@@ -974,7 +1013,15 @@
     saveState(); applyTheme(); renderRoute();
   };
   document.querySelector("#theme-toggle").addEventListener("click", window.toggleAppTheme);
+  words21 = window.Words21Page?.create({
+    app, practiceLayer, dialog, escapeHtml, showToast, announce, todayKey,
+    openLayer: openPracticeLayer, closeLayer: closePracticeLayer, restoreFocus: restoreFocusAfterPractice,
+    rerender: () => renderRoute(),
+  }) || null;
+  window.addEventListener("hashchange", () => { const next = location.hash.slice(1) || "today"; if (next !== route && !session && !words21?.isPracticing()) setRoute(next); });
   applyTheme();
+  const initialRoute = location.hash.slice(1);
+  if (ROUTES.includes(initialRoute) && initialRoute !== "today") { route = initialRoute; syncNav(); }
   renderRoute();
   document.querySelector(".bottom-nav").addEventListener("click", (event) => {
     const button = event.target.closest("[data-route]");

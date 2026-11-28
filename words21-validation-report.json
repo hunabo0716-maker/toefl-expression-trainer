@@ -1,0 +1,72 @@
+{
+  "source": "toefl21_words.csv",
+  "crossChecked": "toefl21_words.json",
+  "version": "21d-v1",
+  "total": 2134,
+  "units": {
+    "1": 101,
+    "2": 102,
+    "3": 102,
+    "4": 101,
+    "5": 103,
+    "6": 102,
+    "7": 101,
+    "8": 102,
+    "9": 101,
+    "10": 101,
+    "11": 103,
+    "12": 102,
+    "13": 102,
+    "14": 102,
+    "15": 102,
+    "16": 102,
+    "17": 102,
+    "18": 100,
+    "19": 101,
+    "20": 101,
+    "21": 101
+  },
+  "errataApplied": [
+    {
+      "id": "U07-012",
+      "unit": 7,
+      "printed": "can",
+      "corrected": "cap",
+      "meaning": "n 盖，罩子"
+    },
+    {
+      "id": "U10-046",
+      "unit": 10,
+      "printed": "kettle",
+      "corrected": "leap",
+      "meaning": "n&v 跳跃；飞跃，跃进；跳跃（的高度[距离]）"
+    }
+  ],
+  "duplicateTermsAfterErrata": [],
+  "cleanedLineBreakSpaces": 24,
+  "gloss": {
+    "maxLength": 12,
+    "withLatinLetters": 0
+  },
+  "distractors": {
+    "minCandidates": 6,
+    "levelCounts": {
+      "samePosSimilarLength": 2123,
+      "functionWords": 11,
+      "samePosAnyLength": 0,
+      "anyPos": 0
+    },
+    "fewerThanVariety": []
+  },
+  "simulation": {
+    "questions": 10670,
+    "uniqueAnswer": true,
+    "distinctOptions": true,
+    "answerPositions": [
+      2656,
+      2605,
+      2640,
+      2769
+    ]
+  }
+}

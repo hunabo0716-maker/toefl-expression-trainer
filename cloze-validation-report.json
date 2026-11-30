@@ -1,0 +1,4678 @@
+{
+  "version": "cloze-v2",
+  "rule": "首句完整；从第二句起连续计数，第 2、4…20 个词挖空；保留前 floor(n/2) 个字母；每段 10 空",
+  "passages": 60,
+  "wordCount": {
+    "min": 72,
+    "max": 88
+  },
+  "blanks": {
+    "total": 600,
+    "functionWords": 209,
+    "contentWords": 391
+  },
+  "coreWords": {
+    "total": 362,
+    "inPassages": 346,
+    "withExtraSentence": 16,
+    "userMock": 23,
+    "words21Overlap": 68
+  },
+  "functionWords": 94,
+  "lexicon": 3797,
+  "formItems": {
+    "total": 49,
+    "rule": "干扰项为同词族、同前缀、词性不同的真实单词（来自核心词表或 21天单词）",
+    "items": [
+      "learned ← learners",
+      "distant ← distance",
+      "required ← requirement",
+      "consolidation ← consolidate",
+      "hierarchies ← hierarchical",
+      "individual ← individually",
+      "prevalent ← prevalence",
+      "continues ← continual / continuous",
+      "founding ← found",
+      "rock ← rocky",
+      "gradual ← gradually",
+      "observe ← observatory",
+      "Geologists ← geologic",
+      "defined ← definition",
+      "roughly ← rough",
+      "demand ← demanding",
+      "distance ← distant",
+      "popular ← popularity",
+      "learners ← learned",
+      "practice ← practical / practitioner",
+      "form ← formation",
+      "regions ← regional",
+      "thorns ← thorny",
+      "reality ← realize",
+      "frequently ← frequent",
+      "builders ← builds",
+      "populations ← populous",
+      "instruction ← instruct",
+      "define ← definition",
+      "usually ← usual",
+      "public ← publicize / publication",
+      "parts ← partially",
+      "slowly ← slows",
+      "usual ← usually",
+      "tend ← tendency",
+      "predictions ← predict",
+      "residents ← reside",
+      "builds ← builders",
+      "energy ← energetic",
+      "multiply ← multiple",
+      "human ← humanity",
+      "system ← systematic",
+      "break ← broken",
+      "regularly ← regular",
+      "strike ← strikingly",
+      "individually ← individual",
+      "demanding ← demand",
+      "sand ← sandy",
+      "slows ← slowly"
+    ]
+  },
+  "copyCheck": {
+    "referenceRuns": 107,
+    "overlaps": 0,
+    "crossPassageOverlaps": 0
+  },
+  "ambiguity": {
+    "policy": "考试模式只接受原词；同前缀、同长度且语法语义同样成立的词，一律改写原句消歧（本版改写 10 处，见 data/cloze/README.md）",
+    "blanksWithSamePrefixLengthWords": 423,
+    "reviewed": "全部人工逐空复核：其余候选词在句法或语义上不成立",
+    "candidates": [
+      {
+        "blank": "P01#2",
+        "answer": "farming",
+        "candidates": [
+          "farmers"
+        ]
+      },
+      {
+        "blank": "P01#3",
+        "answer": "learned",
+        "candidates": [
+          "leather",
+          "leaving"
+        ]
+      },
+      {
+        "blank": "P01#4",
+        "answer": "dig",
+        "candidates": [
+          "dam",
+          "dot",
+          "dim",
+          "dye",
+          "day",
+          "dry",
+          "die",
+          "did"
+        ]
+      },
+      {
+        "blank": "P01#5",
+        "answer": "channels",
+        "candidates": [
+          "changing"
+        ]
+      },
+      {
+        "blank": "P01#6",
+        "answer": "carried",
+        "candidates": [
+          "cartoon",
+          "careful",
+          "carries",
+          "careers"
+        ]
+      },
+      {
+        "blank": "P01#7",
+        "answer": "water",
+        "candidates": [
+          "wagon",
+          "waves",
+          "walls",
+          "waste"
+        ]
+      },
+      {
+        "blank": "P01#8",
+        "answer": "distant",
+        "candidates": [
+          "dispute",
+          "distort",
+          "disturb",
+          "discard",
+          "discern",
+          "disease"
+        ]
+      },
+      {
+        "blank": "P01#9",
+        "answer": "Such",
+        "candidates": [
+          "suit",
+          "sure"
+        ]
+      },
+      {
+        "blank": "P01#10",
+        "answer": "required",
+        "candidates": [
+          "requires"
+        ]
+      },
+      {
+        "blank": "P02#1",
+        "answer": "sleep",
+        "candidates": [
+          "slide",
+          "slope",
+          "sloth",
+          "slave",
+          "slice",
+          "slows"
+        ]
+      },
+      {
+        "blank": "P02#3",
+        "answer": "new",
+        "candidates": [
+          "net",
+          "now",
+          "not",
+          "nap"
+        ]
+      },
+      {
+        "blank": "P02#5",
+        "answer": "stable",
+        "candidates": [
+          "staple",
+          "starve",
+          "status",
+          "stands"
+        ]
+      },
+      {
+        "blank": "P02#6",
+        "answer": "The",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P02#7",
+        "answer": "sorts",
+        "candidates": [
+          "solve",
+          "songs",
+          "sound",
+          "solid",
+          "solar"
+        ]
+      },
+      {
+        "blank": "P02#8",
+        "answer": "events",
+        "candidates": [
+          "evenly"
+        ]
+      },
+      {
+        "blank": "P02#9",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P02#10",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P03#1",
+        "answer": "some",
+        "candidates": [
+          "sort",
+          "soul",
+          "soup",
+          "soap",
+          "sole",
+          "song",
+          "soil",
+          "soon"
+        ]
+      },
+      {
+        "blank": "P03#2",
+        "answer": "species",
+        "candidates": [
+          "specify",
+          "special"
+        ]
+      },
+      {
+        "blank": "P03#5",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P03#7",
+        "answer": "only",
+        "candidates": [
+          "once",
+          "ones"
+        ]
+      },
+      {
+        "blank": "P03#8",
+        "answer": "task",
+        "candidates": [
+          "tail",
+          "tale",
+          "tame",
+          "tank",
+          "tape",
+          "take"
+        ]
+      },
+      {
+        "blank": "P03#9",
+        "answer": "its",
+        "candidates": [
+          "ion",
+          "ice"
+        ]
+      },
+      {
+        "blank": "P03#10",
+        "answer": "life",
+        "candidates": [
+          "limb",
+          "like",
+          "link",
+          "live",
+          "line"
+        ]
+      },
+      {
+        "blank": "P04#2",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P04#3",
+        "answer": "is",
+        "candidates": [
+          "it",
+          "if",
+          "in"
+        ]
+      },
+      {
+        "blank": "P04#6",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P04#7",
+        "answer": "continues",
+        "candidates": [
+          "continual",
+          "continuum"
+        ]
+      },
+      {
+        "blank": "P04#8",
+        "answer": "rise",
+        "candidates": [
+          "risk",
+          "rift",
+          "ring"
+        ]
+      },
+      {
+        "blank": "P05#4",
+        "answer": "stars",
+        "candidates": [
+          "steep",
+          "steer",
+          "staff",
+          "stick",
+          "stake",
+          "stiff",
+          "stalk",
+          "stamp",
+          "sting",
+          "strip",
+          "stock",
+          "stony"
+        ]
+      },
+      {
+        "blank": "P05#6",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P05#7",
+        "answer": "Such",
+        "candidates": [
+          "suit",
+          "sure"
+        ]
+      },
+      {
+        "blank": "P05#8",
+        "answer": "event",
+        "candidates": [
+          "evoke",
+          "every"
+        ]
+      },
+      {
+        "blank": "P05#9",
+        "answer": "as",
+        "candidates": [
+          "an",
+          "at"
+        ]
+      },
+      {
+        "blank": "P05#10",
+        "answer": "supernova",
+        "candidates": [
+          "superheat",
+          "supervise"
+        ]
+      },
+      {
+        "blank": "P06#1",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P06#2",
+        "answer": "was",
+        "candidates": [
+          "way",
+          "wax",
+          "wit",
+          "who",
+          "why"
+        ]
+      },
+      {
+        "blank": "P06#6",
+        "answer": "paradigm",
+        "candidates": [
+          "parallel",
+          "parasite"
+        ]
+      },
+      {
+        "blank": "P06#9",
+        "answer": "was",
+        "candidates": [
+          "way",
+          "wax",
+          "wit",
+          "who",
+          "why"
+        ]
+      },
+      {
+        "blank": "P06#10",
+        "answer": "just",
+        "candidates": [
+          "jury"
+        ]
+      },
+      {
+        "blank": "P07#1",
+        "answer": "founding",
+        "candidates": [
+          "fountain"
+        ]
+      },
+      {
+        "blank": "P07#2",
+        "answer": "most",
+        "candidates": [
+          "moss",
+          "mock",
+          "moth",
+          "mode",
+          "mold",
+          "mood",
+          "moon",
+          "move",
+          "more"
+        ]
+      },
+      {
+        "blank": "P07#4",
+        "answer": "reliable",
+        "candidates": [
+          "religion",
+          "reliably"
+        ]
+      },
+      {
+        "blank": "P07#5",
+        "answer": "protection",
+        "candidates": [
+          "protecting"
+        ]
+      },
+      {
+        "blank": "P07#6",
+        "answer": "attack",
+        "candidates": [
+          "attach",
+          "attain"
+        ]
+      },
+      {
+        "blank": "P07#7",
+        "answer": "access",
+        "candidates": [
+          "accuse",
+          "accord",
+          "accept"
+        ]
+      },
+      {
+        "blank": "P07#8",
+        "answer": "trade",
+        "candidates": [
+          "treat",
+          "trunk",
+          "truth",
+          "tract",
+          "trend",
+          "trial",
+          "trail",
+          "tribe",
+          "trait",
+          "trick",
+          "troop",
+          "trips"
+        ]
+      },
+      {
+        "blank": "P07#9",
+        "answer": "Many",
+        "candidates": [
+          "made",
+          "make",
+          "main",
+          "mark"
+        ]
+      },
+      {
+        "blank": "P07#10",
+        "answer": "began",
+        "candidates": [
+          "beast",
+          "bears",
+          "begin",
+          "bells",
+          "below",
+          "being"
+        ]
+      },
+      {
+        "blank": "P08#1",
+        "answer": "rain",
+        "candidates": [
+          "race",
+          "raft",
+          "rage",
+          "rail",
+          "rank",
+          "rare",
+          "rate"
+        ]
+      },
+      {
+        "blank": "P08#2",
+        "answer": "ice",
+        "candidates": [
+          "ion",
+          "its"
+        ]
+      },
+      {
+        "blank": "P08#4",
+        "answer": "rock",
+        "candidates": [
+          "roam",
+          "roar",
+          "roll",
+          "roof",
+          "rope",
+          "rote",
+          "role"
+        ]
+      },
+      {
+        "blank": "P08#5",
+        "answer": "ways",
+        "candidates": [
+          "wage",
+          "wane",
+          "ward",
+          "ware",
+          "warp",
+          "wary",
+          "wave",
+          "warm",
+          "wait"
+        ]
+      },
+      {
+        "blank": "P08#6",
+        "answer": "are",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "and",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P08#7",
+        "answer": "gradual",
+        "candidates": [
+          "granite",
+          "gravity",
+          "grammar"
+        ]
+      },
+      {
+        "blank": "P08#8",
+        "answer": "observe",
+        "candidates": [
+          "obscure"
+        ]
+      },
+      {
+        "blank": "P08#10",
+        "answer": "measure",
+        "candidates": [
+          "meander",
+          "meaning"
+        ]
+      },
+      {
+        "blank": "P09#2",
+        "answer": "new",
+        "candidates": [
+          "net",
+          "now",
+          "not",
+          "nap"
+        ]
+      },
+      {
+        "blank": "P09#3",
+        "answer": "terms",
+        "candidates": [
+          "teens",
+          "teach",
+          "tests",
+          "teams"
+        ]
+      },
+      {
+        "blank": "P09#4",
+        "answer": "must",
+        "candidates": [
+          "much"
+        ]
+      },
+      {
+        "blank": "P09#6",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P09#7",
+        "answer": "understand",
+        "candidates": [
+          "underscore"
+        ]
+      },
+      {
+        "blank": "P09#8",
+        "answer": "what",
+        "candidates": [
+          "when"
+        ]
+      },
+      {
+        "blank": "P09#9",
+        "answer": "meant",
+        "candidates": [
+          "metal",
+          "meals"
+        ]
+      },
+      {
+        "blank": "P09#10",
+        "answer": "arise",
+        "candidates": [
+          "armor",
+          "array",
+          "argue",
+          "areas"
+        ]
+      },
+      {
+        "blank": "P10#1",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P10#2",
+        "answer": "roughly",
+        "candidates": [
+          "rounded",
+          "routine"
+        ]
+      },
+      {
+        "blank": "P10#3",
+        "answer": "quarter",
+        "candidates": [
+          "qualify"
+        ]
+      },
+      {
+        "blank": "P10#4",
+        "answer": "all",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "and",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P10#5",
+        "answer": "species",
+        "candidates": [
+          "specify",
+          "special"
+        ]
+      },
+      {
+        "blank": "P10#6",
+        "answer": "them",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "they",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P10#7",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P10#9",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P11#3",
+        "answer": "rises",
+        "candidates": [
+          "rival",
+          "ridge",
+          "rifle",
+          "rigid",
+          "river",
+          "risen"
+        ]
+      },
+      {
+        "blank": "P11#4",
+        "answer": "supply",
+        "candidates": [
+          "superb"
+        ]
+      },
+      {
+        "blank": "P11#6",
+        "answer": "can",
+        "candidates": [
+          "cap",
+          "cue",
+          "car"
+        ]
+      },
+      {
+        "blank": "P11#7",
+        "answer": "charge",
+        "candidates": [
+          "chance",
+          "chapel",
+          "change"
+        ]
+      },
+      {
+        "blank": "P11#8",
+        "answer": "The",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P12#1",
+        "answer": "each",
+        "candidates": [
+          "eats"
+        ]
+      },
+      {
+        "blank": "P12#2",
+        "answer": "took",
+        "candidates": [
+          "toad",
+          "town"
+        ]
+      },
+      {
+        "blank": "P12#3",
+        "answer": "minutes",
+        "candidates": [
+          "mineral"
+        ]
+      },
+      {
+        "blank": "P12#4",
+        "answer": "in",
+        "candidates": [
+          "it",
+          "if",
+          "is"
+        ]
+      },
+      {
+        "blank": "P12#5",
+        "answer": "had",
+        "candidates": [
+          "his",
+          "her",
+          "has",
+          "how",
+          "hot"
+        ]
+      },
+      {
+        "blank": "P12#6",
+        "answer": "remain",
+        "candidates": [
+          "remote",
+          "remark",
+          "remind",
+          "remove"
+        ]
+      },
+      {
+        "blank": "P12#8",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P12#9",
+        "answer": "Any",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "all",
+          "and",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P12#10",
+        "answer": "produced",
+        "candidates": [
+          "products",
+          "produces"
+        ]
+      },
+      {
+        "blank": "P13#1",
+        "answer": "snow",
+        "candidates": [
+          "snap"
+        ]
+      },
+      {
+        "blank": "P13#2",
+        "answer": "each",
+        "candidates": [
+          "eats"
+        ]
+      },
+      {
+        "blank": "P13#3",
+        "answer": "it",
+        "candidates": [
+          "if",
+          "in",
+          "is"
+        ]
+      },
+      {
+        "blank": "P13#4",
+        "answer": "tiny",
+        "candidates": [
+          "tile",
+          "till",
+          "tire",
+          "time"
+        ]
+      },
+      {
+        "blank": "P13#5",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P13#6",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P13#7",
+        "answer": "sealed",
+        "candidates": [
+          "search",
+          "season"
+        ]
+      },
+      {
+        "blank": "P13#8",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P13#9",
+        "answer": "below",
+        "candidates": [
+          "beast",
+          "bears",
+          "began",
+          "begin",
+          "bells",
+          "being"
+        ]
+      },
+      {
+        "blank": "P14#2",
+        "answer": "common",
+        "candidates": [
+          "comedy",
+          "coming"
+        ]
+      },
+      {
+        "blank": "P14#5",
+        "answer": "distance",
+        "candidates": [
+          "distinct",
+          "distract",
+          "district"
+        ]
+      },
+      {
+        "blank": "P14#6",
+        "answer": "their",
+        "candidates": [
+          "theme",
+          "throw",
+          "thumb",
+          "thorn",
+          "these",
+          "those",
+          "thing",
+          "there",
+          "three",
+          "think"
+        ]
+      },
+      {
+        "blank": "P14#7",
+        "answer": "Once",
+        "candidates": [
+          "only",
+          "ones"
+        ]
+      },
+      {
+        "blank": "P14#8",
+        "answer": "could",
+        "candidates": [
+          "comet",
+          "coral",
+          "coach",
+          "cover",
+          "cores",
+          "coins",
+          "color",
+          "codes",
+          "costs"
+        ]
+      },
+      {
+        "blank": "P14#9",
+        "answer": "quickly",
+        "candidates": [
+          "quieter",
+          "quizzes"
+        ]
+      },
+      {
+        "blank": "P14#10",
+        "answer": "moved",
+        "candidates": [
+          "motif",
+          "modem",
+          "moral",
+          "moves",
+          "model",
+          "money",
+          "mouth"
+        ]
+      },
+      {
+        "blank": "P15#3",
+        "answer": "methods",
+        "candidates": [
+          "methane"
+        ]
+      },
+      {
+        "blank": "P15#4",
+        "answer": "once",
+        "candidates": [
+          "only",
+          "ones"
+        ]
+      },
+      {
+        "blank": "P15#5",
+        "answer": "find",
+        "candidates": [
+          "fine",
+          "fist",
+          "fish"
+        ]
+      },
+      {
+        "blank": "P15#6",
+        "answer": "way",
+        "candidates": [
+          "wax",
+          "wit",
+          "who",
+          "was",
+          "why"
+        ]
+      },
+      {
+        "blank": "P15#8",
+        "answer": "Some",
+        "candidates": [
+          "sort",
+          "soul",
+          "soup",
+          "soap",
+          "sole",
+          "song",
+          "soil",
+          "soon"
+        ]
+      },
+      {
+        "blank": "P15#10",
+        "answer": "position",
+        "candidates": [
+          "positive"
+        ]
+      },
+      {
+        "blank": "P16#2",
+        "answer": "is",
+        "candidates": [
+          "it",
+          "if",
+          "in"
+        ]
+      },
+      {
+        "blank": "P16#3",
+        "answer": "learners",
+        "candidates": [
+          "learning"
+        ]
+      },
+      {
+        "blank": "P16#6",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P16#7",
+        "answer": "reading",
+        "candidates": [
+          "realism",
+          "realize",
+          "reality",
+          "reasons"
+        ]
+      },
+      {
+        "blank": "P16#8",
+        "answer": "again",
+        "candidates": [
+          "agent"
+        ]
+      },
+      {
+        "blank": "P16#9",
+        "answer": "students",
+        "candidates": [
+          "studying"
+        ]
+      },
+      {
+        "blank": "P17#1",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P17#3",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P17#4",
+        "answer": "pollen",
+        "candidates": [
+          "policy"
+        ]
+      },
+      {
+        "blank": "P17#5",
+        "answer": "allows",
+        "candidates": [
+          "allude"
+        ]
+      },
+      {
+        "blank": "P17#6",
+        "answer": "plants",
+        "candidates": [
+          "plague",
+          "plasma",
+          "plates",
+          "places",
+          "planet",
+          "planes",
+          "plains",
+          "played"
+        ]
+      },
+      {
+        "blank": "P17#7",
+        "answer": "form",
+        "candidates": [
+          "folk",
+          "food",
+          "foot",
+          "four"
+        ]
+      },
+      {
+        "blank": "P17#8",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P17#9",
+        "answer": "In",
+        "candidates": [
+          "it",
+          "if",
+          "is"
+        ]
+      },
+      {
+        "blank": "P17#10",
+        "answer": "regions",
+        "candidates": [
+          "regular"
+        ]
+      },
+      {
+        "blank": "P18#1",
+        "answer": "air",
+        "candidates": [
+          "axe",
+          "ape",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "and",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P18#2",
+        "answer": "moves",
+        "candidates": [
+          "motif",
+          "modem",
+          "moral",
+          "moved",
+          "model",
+          "money",
+          "mouth"
+        ]
+      },
+      {
+        "blank": "P18#3",
+        "answer": "waves",
+        "candidates": [
+          "wagon",
+          "water",
+          "walls",
+          "waste"
+        ]
+      },
+      {
+        "blank": "P18#4",
+        "answer": "pressure",
+        "candidates": [
+          "presence",
+          "prestige"
+        ]
+      },
+      {
+        "blank": "P18#5",
+        "answer": "spread",
+        "candidates": [
+          "sprawl",
+          "sprout"
+        ]
+      },
+      {
+        "blank": "P18#6",
+        "answer": "from",
+        "candidates": [
+          "free"
+        ]
+      },
+      {
+        "blank": "P18#8",
+        "answer": "every",
+        "candidates": [
+          "evoke",
+          "event"
+        ]
+      },
+      {
+        "blank": "P18#9",
+        "answer": "The",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P18#10",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P19#2",
+        "answer": "serve",
+        "candidates": [
+          "sense",
+          "seeds",
+          "seems"
+        ]
+      },
+      {
+        "blank": "P19#3",
+        "answer": "mark",
+        "candidates": [
+          "made",
+          "make",
+          "main",
+          "many"
+        ]
+      },
+      {
+        "blank": "P19#4",
+        "answer": "events",
+        "candidates": [
+          "evenly"
+        ]
+      },
+      {
+        "blank": "P19#8",
+        "answer": "Sharing",
+        "candidates": [
+          "shallow",
+          "sharply",
+          "shaking"
+        ]
+      },
+      {
+        "blank": "P19#9",
+        "answer": "dish",
+        "candidates": [
+          "dime",
+          "dive"
+        ]
+      },
+      {
+        "blank": "P20#1",
+        "answer": "species",
+        "candidates": [
+          "specify",
+          "special"
+        ]
+      },
+      {
+        "blank": "P20#3",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P20#4",
+        "answer": "their",
+        "candidates": [
+          "theme",
+          "throw",
+          "thumb",
+          "thorn",
+          "these",
+          "those",
+          "thing",
+          "there",
+          "three",
+          "think"
+        ]
+      },
+      {
+        "blank": "P20#6",
+        "answer": "eat",
+        "candidates": [
+          "era",
+          "end",
+          "eye"
+        ]
+      },
+      {
+        "blank": "P20#7",
+        "answer": "grow",
+        "candidates": [
+          "grew"
+        ]
+      },
+      {
+        "blank": "P20#8",
+        "answer": "thorns",
+        "candidates": [
+          "thorny",
+          "though"
+        ]
+      },
+      {
+        "blank": "P20#9",
+        "answer": "tough",
+        "candidates": [
+          "towel",
+          "tower",
+          "toxic",
+          "topic",
+          "touch",
+          "tools",
+          "towns",
+          "today",
+          "total"
+        ]
+      },
+      {
+        "blank": "P20#10",
+        "answer": "layers",
+        "candidates": [
+          "layout"
+        ]
+      },
+      {
+        "blank": "P21#1",
+        "answer": "it",
+        "candidates": [
+          "if",
+          "in",
+          "is"
+        ]
+      },
+      {
+        "blank": "P21#3",
+        "answer": "measured",
+        "candidates": [
+          "measures"
+        ]
+      },
+      {
+        "blank": "P21#4",
+        "answer": "by",
+        "candidates": [
+          "be"
+        ]
+      },
+      {
+        "blank": "P21#5",
+        "answer": "position",
+        "candidates": [
+          "positive"
+        ]
+      },
+      {
+        "blank": "P21#6",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P21#7",
+        "answer": "or",
+        "candidates": [
+          "of",
+          "on"
+        ]
+      },
+      {
+        "blank": "P21#8",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P21#9",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P21#10",
+        "answer": "bells",
+        "candidates": [
+          "beast",
+          "bears",
+          "began",
+          "begin",
+          "below",
+          "being"
+        ]
+      },
+      {
+        "blank": "P22#3",
+        "answer": "can",
+        "candidates": [
+          "cap",
+          "cue",
+          "car"
+        ]
+      },
+      {
+        "blank": "P22#4",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P22#5",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P22#7",
+        "answer": "close",
+        "candidates": [
+          "clerk",
+          "cliff",
+          "cling",
+          "clear",
+          "class",
+          "clock",
+          "clean",
+          "claim"
+        ]
+      },
+      {
+        "blank": "P22#9",
+        "answer": "such",
+        "candidates": [
+          "suit",
+          "sure"
+        ]
+      },
+      {
+        "blank": "P23#1",
+        "answer": "reality",
+        "candidates": [
+          "realism",
+          "realize",
+          "reading",
+          "reasons"
+        ]
+      },
+      {
+        "blank": "P23#4",
+        "answer": "by",
+        "candidates": [
+          "be"
+        ]
+      },
+      {
+        "blank": "P23#5",
+        "answer": "way",
+        "candidates": [
+          "wax",
+          "wit",
+          "who",
+          "was",
+          "why"
+        ]
+      },
+      {
+        "blank": "P23#6",
+        "answer": "is",
+        "candidates": [
+          "it",
+          "if",
+          "in"
+        ]
+      },
+      {
+        "blank": "P23#8",
+        "answer": "For",
+        "candidates": [
+          "fur",
+          "fir",
+          "fog",
+          "fly",
+          "few",
+          "far",
+          "fat"
+        ]
+      },
+      {
+        "blank": "P23#10",
+        "answer": "sound",
+        "candidates": [
+          "solve",
+          "songs",
+          "sorts",
+          "solid",
+          "solar"
+        ]
+      },
+      {
+        "blank": "P24#1",
+        "answer": "builders",
+        "candidates": [
+          "building"
+        ]
+      },
+      {
+        "blank": "P24#2",
+        "answer": "heavy",
+        "candidates": [
+          "hence",
+          "heart",
+          "heads",
+          "helps"
+        ]
+      },
+      {
+        "blank": "P24#3",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P24#4",
+        "answer": "heat",
+        "candidates": [
+          "herb",
+          "herd",
+          "heal",
+          "heed",
+          "help"
+        ]
+      },
+      {
+        "blank": "P24#5",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P24#6",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P24#7",
+        "answer": "it",
+        "candidates": [
+          "if",
+          "in",
+          "is"
+        ]
+      },
+      {
+        "blank": "P24#8",
+        "answer": "at",
+        "candidates": [
+          "an",
+          "as"
+        ]
+      },
+      {
+        "blank": "P24#10",
+        "answer": "create",
+        "candidates": [
+          "credit"
+        ]
+      },
+      {
+        "blank": "P25#1",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P25#2",
+        "answer": "decades",
+        "candidates": [
+          "deceive",
+          "declare",
+          "decline",
+          "decides",
+          "decided"
+        ]
+      },
+      {
+        "blank": "P25#3",
+        "answer": "learned",
+        "candidates": [
+          "leather",
+          "leaving"
+        ]
+      },
+      {
+        "blank": "P25#4",
+        "answer": "place",
+        "candidates": [
+          "plaza",
+          "pluck",
+          "plain",
+          "plank",
+          "plant",
+          "plate"
+        ]
+      },
+      {
+        "blank": "P25#5",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P25#8",
+        "answer": "chips",
+        "candidates": [
+          "chaos",
+          "chest",
+          "chief",
+          "chill",
+          "chord",
+          "chunk",
+          "check",
+          "chain"
+        ]
+      },
+      {
+        "blank": "P25#10",
+        "answer": "made",
+        "candidates": [
+          "make",
+          "main",
+          "mark",
+          "many"
+        ]
+      },
+      {
+        "blank": "P26#4",
+        "answer": "ate",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "any",
+          "all",
+          "and",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P26#5",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P26#7",
+        "answer": "along",
+        "candidates": [
+          "alarm",
+          "algae",
+          "alien",
+          "alloy",
+          "alter",
+          "allow",
+          "alone"
+        ]
+      },
+      {
+        "blank": "P26#10",
+        "answer": "later",
+        "candidates": [
+          "lathe",
+          "label",
+          "larva",
+          "layer",
+          "large",
+          "labor",
+          "lasts"
+        ]
+      },
+      {
+        "blank": "P27#1",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P27#2",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P27#3",
+        "answer": "most",
+        "candidates": [
+          "moss",
+          "mock",
+          "moth",
+          "mode",
+          "mold",
+          "mood",
+          "moon",
+          "move",
+          "more"
+        ]
+      },
+      {
+        "blank": "P27#4",
+        "answer": "them",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "they",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P27#5",
+        "answer": "form",
+        "candidates": [
+          "folk",
+          "food",
+          "foot",
+          "four"
+        ]
+      },
+      {
+        "blank": "P27#7",
+        "answer": "any",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "all",
+          "and",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P27#8",
+        "answer": "instruction",
+        "candidates": [
+          "instruments"
+        ]
+      },
+      {
+        "blank": "P27#9",
+        "answer": "have",
+        "candidates": [
+          "hang",
+          "harm",
+          "hail",
+          "haul",
+          "hall",
+          "halt",
+          "hard"
+        ]
+      },
+      {
+        "blank": "P28#2",
+        "answer": "exposed",
+        "candidates": [
+          "exploit",
+          "explode",
+          "explain",
+          "experts"
+        ]
+      },
+      {
+        "blank": "P28#5",
+        "answer": "surface",
+        "candidates": [
+          "surgeon",
+          "surpass",
+          "surplus",
+          "survive"
+        ]
+      },
+      {
+        "blank": "P28#7",
+        "answer": "weak",
+        "candidates": [
+          "wear",
+          "weed",
+          "well",
+          "were"
+        ]
+      },
+      {
+        "blank": "P28#8",
+        "answer": "compounds",
+        "candidates": [
+          "component",
+          "companies",
+          "computers",
+          "computing",
+          "composers",
+          "competing"
+        ]
+      },
+      {
+        "blank": "P28#9",
+        "answer": "layer",
+        "candidates": [
+          "lathe",
+          "label",
+          "larva",
+          "later",
+          "large",
+          "labor",
+          "lasts"
+        ]
+      },
+      {
+        "blank": "P28#10",
+        "answer": "breaks",
+        "candidates": [
+          "breach",
+          "breeze"
+        ]
+      },
+      {
+        "blank": "P29#1",
+        "answer": "its",
+        "candidates": [
+          "ion",
+          "ice"
+        ]
+      },
+      {
+        "blank": "P29#4",
+        "answer": "made",
+        "candidates": [
+          "make",
+          "main",
+          "mark",
+          "many"
+        ]
+      },
+      {
+        "blank": "P29#5",
+        "answer": "gold",
+        "candidates": [
+          "goal",
+          "good"
+        ]
+      },
+      {
+        "blank": "P29#6",
+        "answer": "silver",
+        "candidates": [
+          "silica"
+        ]
+      },
+      {
+        "blank": "P29#7",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P29#9",
+        "answer": "value",
+        "candidates": [
+          "vague",
+          "valid",
+          "vapor",
+          "vault"
+        ]
+      },
+      {
+        "blank": "P29#10",
+        "answer": "paper",
+        "candidates": [
+          "patch",
+          "panel",
+          "parts",
+          "parks",
+          "paint",
+          "paths",
+          "packs"
+        ]
+      },
+      {
+        "blank": "P30#1",
+        "answer": "define",
+        "candidates": [
+          "defend",
+          "defeat"
+        ]
+      },
+      {
+        "blank": "P30#2",
+        "answer": "by",
+        "candidates": [
+          "be"
+        ]
+      },
+      {
+        "blank": "P30#3",
+        "answer": "small",
+        "candidates": [
+          "smell",
+          "smoke"
+        ]
+      },
+      {
+        "blank": "P30#4",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P30#5",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P30#6",
+        "answer": "which",
+        "candidates": [
+          "whale",
+          "wheat",
+          "where",
+          "while",
+          "whole",
+          "white"
+        ]
+      },
+      {
+        "blank": "P30#8",
+        "answer": "than",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "they",
+          "them",
+          "then"
+        ]
+      },
+      {
+        "blank": "P31#2",
+        "answer": "long",
+        "candidates": [
+          "lone",
+          "loom",
+          "load",
+          "look",
+          "lost",
+          "loss",
+          "lose"
+        ]
+      },
+      {
+        "blank": "P31#3",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P31#4",
+        "answer": "them",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "they",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P31#6",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P31#8",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P31#10",
+        "answer": "them",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "they",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P32#4",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P32#5",
+        "answer": "germ",
+        "candidates": [
+          "gear"
+        ]
+      },
+      {
+        "blank": "P32#6",
+        "answer": "only",
+        "candidates": [
+          "once",
+          "ones"
+        ]
+      },
+      {
+        "blank": "P32#7",
+        "answer": "parts",
+        "candidates": [
+          "patch",
+          "panel",
+          "paper",
+          "parks",
+          "paint",
+          "paths",
+          "packs"
+        ]
+      },
+      {
+        "blank": "P32#8",
+        "answer": "it",
+        "candidates": [
+          "if",
+          "in",
+          "is"
+        ]
+      },
+      {
+        "blank": "P32#9",
+        "answer": "body",
+        "candidates": [
+          "boil",
+          "bond",
+          "boom",
+          "both",
+          "born",
+          "boat"
+        ]
+      },
+      {
+        "blank": "P32#10",
+        "answer": "by",
+        "candidates": [
+          "be"
+        ]
+      },
+      {
+        "blank": "P33#2",
+        "answer": "many",
+        "candidates": [
+          "made",
+          "make",
+          "main",
+          "mark"
+        ]
+      },
+      {
+        "blank": "P33#3",
+        "answer": "now",
+        "candidates": [
+          "net",
+          "new",
+          "not",
+          "nap"
+        ]
+      },
+      {
+        "blank": "P33#4",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P33#5",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P33#6",
+        "answer": "who",
+        "candidates": [
+          "way",
+          "wax",
+          "wit",
+          "was",
+          "why"
+        ]
+      },
+      {
+        "blank": "P33#8",
+        "answer": "them",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "they",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P33#9",
+        "answer": "one",
+        "candidates": [
+          "odd",
+          "ore",
+          "out",
+          "our",
+          "own",
+          "old",
+          "oil",
+          "off"
+        ]
+      },
+      {
+        "blank": "P33#10",
+        "answer": "comment",
+        "candidates": [
+          "commute",
+          "compact",
+          "compass",
+          "compile",
+          "complex",
+          "compose",
+          "company",
+          "compete"
+        ]
+      },
+      {
+        "blank": "P34#2",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P34#4",
+        "answer": "bears",
+        "candidates": [
+          "beast",
+          "began",
+          "begin",
+          "bells",
+          "below",
+          "being"
+        ]
+      },
+      {
+        "blank": "P34#5",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P34#6",
+        "answer": "hearts",
+        "candidates": [
+          "heaven",
+          "health"
+        ]
+      },
+      {
+        "blank": "P34#7",
+        "answer": "much",
+        "candidates": [
+          "must"
+        ]
+      },
+      {
+        "blank": "P34#8",
+        "answer": "slowly",
+        "candidates": [
+          "slower"
+        ]
+      },
+      {
+        "blank": "P34#9",
+        "answer": "usual",
+        "candidates": [
+          "usher"
+        ]
+      },
+      {
+        "blank": "P35#1",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P35#2",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P35#3",
+        "answer": "on",
+        "candidates": [
+          "or",
+          "of"
+        ]
+      },
+      {
+        "blank": "P35#4",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P35#5",
+        "answer": "absorb",
+        "candidates": [
+          "absent",
+          "absurd"
+        ]
+      },
+      {
+        "blank": "P35#6",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P35#8",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P35#9",
+        "answer": "They",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P35#10",
+        "answer": "keep",
+        "candidates": [
+          "keen"
+        ]
+      },
+      {
+        "blank": "P36#1",
+        "answer": "merchants",
+        "candidates": [
+          "merciless"
+        ]
+      },
+      {
+        "blank": "P36#3",
+        "answer": "regions",
+        "candidates": [
+          "regular"
+        ]
+      },
+      {
+        "blank": "P36#5",
+        "answer": "new",
+        "candidates": [
+          "net",
+          "now",
+          "not",
+          "nap"
+        ]
+      },
+      {
+        "blank": "P36#8",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P36#10",
+        "answer": "paper",
+        "candidates": [
+          "patch",
+          "panel",
+          "parts",
+          "parks",
+          "paint",
+          "paths",
+          "packs"
+        ]
+      },
+      {
+        "blank": "P37#3",
+        "answer": "tend",
+        "candidates": [
+          "term",
+          "team",
+          "tear",
+          "test"
+        ]
+      },
+      {
+        "blank": "P37#6",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P37#7",
+        "answer": "day",
+        "candidates": [
+          "dam",
+          "dot",
+          "dim",
+          "dye",
+          "dig",
+          "dry",
+          "die",
+          "did"
+        ]
+      },
+      {
+        "blank": "P37#8",
+        "answer": "forget",
+        "candidates": [
+          "forage",
+          "formed",
+          "forest",
+          "forces",
+          "formal"
+        ]
+      },
+      {
+        "blank": "P37#10",
+        "answer": "with",
+        "candidates": [
+          "wipe",
+          "will",
+          "wind",
+          "wild",
+          "wide"
+        ]
+      },
+      {
+        "blank": "P38#1",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P38#3",
+        "answer": "their",
+        "candidates": [
+          "theme",
+          "throw",
+          "thumb",
+          "thorn",
+          "these",
+          "those",
+          "thing",
+          "there",
+          "three",
+          "think"
+        ]
+      },
+      {
+        "blank": "P38#4",
+        "answer": "has",
+        "candidates": [
+          "his",
+          "her",
+          "had",
+          "how",
+          "hot"
+        ]
+      },
+      {
+        "blank": "P38#6",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P38#7",
+        "answer": "now",
+        "candidates": [
+          "net",
+          "new",
+          "not",
+          "nap"
+        ]
+      },
+      {
+        "blank": "P38#8",
+        "answer": "with",
+        "candidates": [
+          "wipe",
+          "will",
+          "wind",
+          "wild",
+          "wide"
+        ]
+      },
+      {
+        "blank": "P38#9",
+        "answer": "power",
+        "candidates": [
+          "polar",
+          "posts",
+          "poles",
+          "poems"
+        ]
+      },
+      {
+        "blank": "P38#10",
+        "answer": "in",
+        "candidates": [
+          "it",
+          "if",
+          "is"
+        ]
+      },
+      {
+        "blank": "P39#2",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P39#3",
+        "answer": "solved",
+        "candidates": [
+          "solder"
+        ]
+      },
+      {
+        "blank": "P39#5",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P39#7",
+        "answer": "closed",
+        "candidates": [
+          "clocks",
+          "cloudy"
+        ]
+      },
+      {
+        "blank": "P39#9",
+        "answer": "night",
+        "candidates": [
+          "niche"
+        ]
+      },
+      {
+        "blank": "P39#10",
+        "answer": "arm",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "ate",
+          "any",
+          "all",
+          "and",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P40#2",
+        "answer": "teach",
+        "candidates": [
+          "teens",
+          "terms",
+          "tests",
+          "teams"
+        ]
+      },
+      {
+        "blank": "P40#4",
+        "answer": "work",
+        "candidates": [
+          "wool",
+          "worm",
+          "wolf",
+          "word"
+        ]
+      },
+      {
+        "blank": "P40#5",
+        "answer": "ideas",
+        "candidates": [
+          "ideal"
+        ]
+      },
+      {
+        "blank": "P40#6",
+        "answer": "resolve",
+        "candidates": [
+          "reserve",
+          "reshape",
+          "residue",
+          "respect",
+          "respond",
+          "restore",
+          "results"
+        ]
+      },
+      {
+        "blank": "P40#7",
+        "answer": "with",
+        "candidates": [
+          "wipe",
+          "will",
+          "wind",
+          "wild",
+          "wide"
+        ]
+      },
+      {
+        "blank": "P40#8",
+        "answer": "classmates",
+        "candidates": [
+          "classrooms"
+        ]
+      },
+      {
+        "blank": "P40#10",
+        "answer": "one",
+        "candidates": [
+          "odd",
+          "ore",
+          "out",
+          "our",
+          "own",
+          "old",
+          "oil",
+          "off"
+        ]
+      },
+      {
+        "blank": "P41#2",
+        "answer": "on",
+        "candidates": [
+          "or",
+          "of"
+        ]
+      },
+      {
+        "blank": "P41#3",
+        "answer": "ocean",
+        "candidates": [
+          "occur"
+        ]
+      },
+      {
+        "blank": "P41#4",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P41#5",
+        "answer": "computers",
+        "candidates": [
+          "component",
+          "companies",
+          "compounds",
+          "computing",
+          "composers",
+          "competing"
+        ]
+      },
+      {
+        "blank": "P41#6",
+        "answer": "analyze",
+        "candidates": [
+          "analogy"
+        ]
+      },
+      {
+        "blank": "P41#8",
+        "answer": "data",
+        "candidates": [
+          "damp",
+          "dawn",
+          "days",
+          "dams"
+        ]
+      },
+      {
+        "blank": "P41#9",
+        "answer": "hour",
+        "candidates": [
+          "hook",
+          "hope",
+          "hold",
+          "home",
+          "host"
+        ]
+      },
+      {
+        "blank": "P41#10",
+        "answer": "forecast",
+        "candidates": [
+          "foremost"
+        ]
+      },
+      {
+        "blank": "P42#1",
+        "answer": "have",
+        "candidates": [
+          "hang",
+          "harm",
+          "hail",
+          "haul",
+          "hall",
+          "halt",
+          "hard"
+        ]
+      },
+      {
+        "blank": "P42#2",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P42#4",
+        "answer": "songs",
+        "candidates": [
+          "solve",
+          "sorts",
+          "sound",
+          "solid",
+          "solar"
+        ]
+      },
+      {
+        "blank": "P42#5",
+        "answer": "chemicals",
+        "candidates": [
+          "chemistry"
+        ]
+      },
+      {
+        "blank": "P42#6",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P42#7",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P42#8",
+        "answer": "linked",
+        "candidates": [
+          "linear"
+        ]
+      },
+      {
+        "blank": "P42#9",
+        "answer": "pleasure",
+        "candidates": [
+          "pleasant"
+        ]
+      },
+      {
+        "blank": "P43#2",
+        "answer": "example",
+        "candidates": [
+          "exactly"
+        ]
+      },
+      {
+        "blank": "P43#3",
+        "answer": "completely",
+        "candidates": [
+          "complement",
+          "completing"
+        ]
+      },
+      {
+        "blank": "P43#4",
+        "answer": "missing",
+        "candidates": [
+          "mission",
+          "mistake"
+        ]
+      },
+      {
+        "blank": "P43#6",
+        "answer": "muscles",
+        "candidates": [
+          "musical"
+        ]
+      },
+      {
+        "blank": "P43#8",
+        "answer": "near",
+        "candidates": [
+          "neck",
+          "nest",
+          "next"
+        ]
+      },
+      {
+        "blank": "P43#9",
+        "answer": "wound",
+        "candidates": [
+          "would",
+          "words",
+          "worth",
+          "world",
+          "works",
+          "worry"
+        ]
+      },
+      {
+        "blank": "P44#1",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P44#3",
+        "answer": "many",
+        "candidates": [
+          "made",
+          "make",
+          "main",
+          "mark"
+        ]
+      },
+      {
+        "blank": "P44#4",
+        "answer": "offer",
+        "candidates": [
+          "often"
+        ]
+      },
+      {
+        "blank": "P44#5",
+        "answer": "internet",
+        "candidates": [
+          "integral",
+          "interact",
+          "interior",
+          "interval"
+        ]
+      },
+      {
+        "blank": "P44#7",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P44#8",
+        "answer": "spaces",
+        "candidates": [
+          "sparse"
+        ]
+      },
+      {
+        "blank": "P44#9",
+        "answer": "study",
+        "candidates": [
+          "steep",
+          "steer",
+          "staff",
+          "stick",
+          "stake",
+          "stiff",
+          "stalk",
+          "stamp",
+          "sting",
+          "strip",
+          "stock",
+          "stony"
+        ]
+      },
+      {
+        "blank": "P45#2",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P45#3",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P45#4",
+        "answer": "plates",
+        "candidates": [
+          "plague",
+          "plasma",
+          "plants",
+          "places",
+          "planet",
+          "planes",
+          "plains",
+          "played"
+        ]
+      },
+      {
+        "blank": "P45#5",
+        "answer": "many",
+        "candidates": [
+          "made",
+          "make",
+          "main",
+          "mark"
+        ]
+      },
+      {
+        "blank": "P45#6",
+        "answer": "until",
+        "candidates": [
+          "union",
+          "unity",
+          "under"
+        ]
+      },
+      {
+        "blank": "P45#7",
+        "answer": "rock",
+        "candidates": [
+          "roam",
+          "roar",
+          "roll",
+          "roof",
+          "rope",
+          "rote",
+          "role"
+        ]
+      },
+      {
+        "blank": "P45#8",
+        "answer": "breaks",
+        "candidates": [
+          "breach",
+          "breeze"
+        ]
+      },
+      {
+        "blank": "P45#10",
+        "answer": "travels",
+        "candidates": [
+          "traffic",
+          "tragedy",
+          "transit",
+          "trading",
+          "traders"
+        ]
+      },
+      {
+        "blank": "P46#1",
+        "answer": "fact",
+        "candidates": [
+          "fair",
+          "fame",
+          "face",
+          "farm",
+          "fast",
+          "fake",
+          "fade",
+          "fats",
+          "fall",
+          "fail"
+        ]
+      },
+      {
+        "blank": "P46#2",
+        "answer": "body",
+        "candidates": [
+          "boil",
+          "bond",
+          "boom",
+          "both",
+          "born",
+          "boat"
+        ]
+      },
+      {
+        "blank": "P46#5",
+        "answer": "cells",
+        "candidates": [
+          "cease",
+          "cedar"
+        ]
+      },
+      {
+        "blank": "P46#7",
+        "answer": "some",
+        "candidates": [
+          "sort",
+          "soul",
+          "soup",
+          "soap",
+          "sole",
+          "song",
+          "soil",
+          "soon"
+        ]
+      },
+      {
+        "blank": "P46#9",
+        "answer": "food",
+        "candidates": [
+          "folk",
+          "form",
+          "foot",
+          "four"
+        ]
+      },
+      {
+        "blank": "P46#10",
+        "answer": "arise",
+        "candidates": [
+          "armor",
+          "array",
+          "argue",
+          "areas"
+        ]
+      },
+      {
+        "blank": "P47#2",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P47#3",
+        "answer": "had",
+        "candidates": [
+          "his",
+          "her",
+          "has",
+          "how",
+          "hot"
+        ]
+      },
+      {
+        "blank": "P47#4",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P47#6",
+        "answer": "dishes",
+        "candidates": [
+          "dismay"
+        ]
+      },
+      {
+        "blank": "P47#7",
+        "answer": "had",
+        "candidates": [
+          "his",
+          "her",
+          "has",
+          "how",
+          "hot"
+        ]
+      },
+      {
+        "blank": "P47#9",
+        "answer": "Instead",
+        "candidates": [
+          "insight",
+          "inspect",
+          "inspire",
+          "install",
+          "instant",
+          "insects"
+        ]
+      },
+      {
+        "blank": "P48#1",
+        "answer": "trips",
+        "candidates": [
+          "treat",
+          "trunk",
+          "truth",
+          "tract",
+          "trend",
+          "trial",
+          "trail",
+          "tribe",
+          "trait",
+          "trick",
+          "troop",
+          "trade"
+        ]
+      },
+      {
+        "blank": "P48#4",
+        "answer": "are",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "and",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P48#8",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P48#9",
+        "answer": "times",
+        "candidates": [
+          "tight",
+          "title",
+          "tides"
+        ]
+      },
+      {
+        "blank": "P48#10",
+        "answer": "included",
+        "candidates": [
+          "inclined"
+        ]
+      },
+      {
+        "blank": "P49#2",
+        "answer": "unsure",
+        "candidates": [
+          "unsafe"
+        ]
+      },
+      {
+        "blank": "P49#4",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P49#5",
+        "answer": "look",
+        "candidates": [
+          "lone",
+          "loom",
+          "load",
+          "long",
+          "lost",
+          "loss",
+          "lose"
+        ]
+      },
+      {
+        "blank": "P49#6",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P49#7",
+        "answer": "what",
+        "candidates": [
+          "when"
+        ]
+      },
+      {
+        "blank": "P50#1",
+        "answer": "their",
+        "candidates": [
+          "theme",
+          "throw",
+          "thumb",
+          "thorn",
+          "these",
+          "those",
+          "thing",
+          "there",
+          "three",
+          "think"
+        ]
+      },
+      {
+        "blank": "P50#3",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P50#4",
+        "answer": "multiply",
+        "candidates": [
+          "multiple"
+        ]
+      },
+      {
+        "blank": "P50#5",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P50#6",
+        "answer": "out",
+        "candidates": [
+          "odd",
+          "ore",
+          "one",
+          "our",
+          "own",
+          "old",
+          "oil",
+          "off"
+        ]
+      },
+      {
+        "blank": "P50#7",
+        "answer": "species",
+        "candidates": [
+          "specify",
+          "special"
+        ]
+      },
+      {
+        "blank": "P50#8",
+        "answer": "compete",
+        "candidates": [
+          "commute",
+          "compact",
+          "compass",
+          "compile",
+          "complex",
+          "compose",
+          "comment",
+          "company"
+        ]
+      },
+      {
+        "blank": "P50#9",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P50#10",
+        "answer": "food",
+        "candidates": [
+          "folk",
+          "form",
+          "foot",
+          "four"
+        ]
+      },
+      {
+        "blank": "P51#1",
+        "answer": "broken",
+        "candidates": [
+          "bronze"
+        ]
+      },
+      {
+        "blank": "P51#2",
+        "answer": "reveal",
+        "candidates": [
+          "revere",
+          "review",
+          "revise"
+        ]
+      },
+      {
+        "blank": "P51#4",
+        "answer": "made",
+        "candidates": [
+          "make",
+          "main",
+          "mark",
+          "many"
+        ]
+      },
+      {
+        "blank": "P51#5",
+        "answer": "they",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P51#6",
+        "answer": "decorated",
+        "candidates": [
+          "decompose"
+        ]
+      },
+      {
+        "blank": "P51#7",
+        "answer": "which",
+        "candidates": [
+          "whale",
+          "wheat",
+          "where",
+          "while",
+          "whole",
+          "white"
+        ]
+      },
+      {
+        "blank": "P51#8",
+        "answer": "produced",
+        "candidates": [
+          "products",
+          "produces"
+        ]
+      },
+      {
+        "blank": "P51#9",
+        "answer": "Because",
+        "candidates": [
+          "becomes"
+        ]
+      },
+      {
+        "blank": "P51#10",
+        "answer": "clay",
+        "candidates": [
+          "claw",
+          "clip",
+          "clue"
+        ]
+      },
+      {
+        "blank": "P52#1",
+        "answer": "gravity",
+        "candidates": [
+          "granite",
+          "gradual",
+          "grammar"
+        ]
+      },
+      {
+        "blank": "P52#2",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P52#4",
+        "answer": "it",
+        "candidates": [
+          "if",
+          "in",
+          "is"
+        ]
+      },
+      {
+        "blank": "P52#6",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P52#7",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P52#8",
+        "answer": "earth",
+        "candidates": [
+          "eager",
+          "early"
+        ]
+      },
+      {
+        "blank": "P52#9",
+        "answer": "faces",
+        "candidates": [
+          "fatal",
+          "faint",
+          "faith",
+          "faded",
+          "faced",
+          "falls",
+          "facts"
+        ]
+      },
+      {
+        "blank": "P52#10",
+        "answer": "moon",
+        "candidates": [
+          "moss",
+          "mock",
+          "moth",
+          "mode",
+          "mold",
+          "mood",
+          "move",
+          "more",
+          "most"
+        ]
+      },
+      {
+        "blank": "P53#1",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P53#2",
+        "answer": "everyone",
+        "candidates": [
+          "everyday"
+        ]
+      },
+      {
+        "blank": "P53#3",
+        "answer": "arrive",
+        "candidates": [
+          "arrest"
+        ]
+      },
+      {
+        "blank": "P53#4",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P53#5",
+        "answer": "hour",
+        "candidates": [
+          "hook",
+          "hope",
+          "hold",
+          "home",
+          "host"
+        ]
+      },
+      {
+        "blank": "P53#6",
+        "answer": "companies",
+        "candidates": [
+          "component",
+          "compounds",
+          "computers",
+          "computing",
+          "composers",
+          "competing"
+        ]
+      },
+      {
+        "blank": "P53#8",
+        "answer": "choose",
+        "candidates": [
+          "chorus",
+          "choice"
+        ]
+      },
+      {
+        "blank": "P53#9",
+        "answer": "their",
+        "candidates": [
+          "theme",
+          "throw",
+          "thumb",
+          "thorn",
+          "these",
+          "those",
+          "thing",
+          "there",
+          "three",
+          "think"
+        ]
+      },
+      {
+        "blank": "P54#4",
+        "answer": "such",
+        "candidates": [
+          "suit",
+          "sure"
+        ]
+      },
+      {
+        "blank": "P54#5",
+        "answer": "which",
+        "candidates": [
+          "whale",
+          "wheat",
+          "where",
+          "while",
+          "whole",
+          "white"
+        ]
+      },
+      {
+        "blank": "P54#6",
+        "answer": "break",
+        "candidates": [
+          "brass",
+          "breed",
+          "brick",
+          "brief",
+          "brain",
+          "bring"
+        ]
+      },
+      {
+        "blank": "P54#7",
+        "answer": "food",
+        "candidates": [
+          "folk",
+          "form",
+          "foot",
+          "four"
+        ]
+      },
+      {
+        "blank": "P54#8",
+        "answer": "make",
+        "candidates": [
+          "made",
+          "main",
+          "mark",
+          "many"
+        ]
+      },
+      {
+        "blank": "P55#2",
+        "answer": "were",
+        "candidates": [
+          "wear",
+          "weed",
+          "well",
+          "weak"
+        ]
+      },
+      {
+        "blank": "P55#4",
+        "answer": "keep",
+        "candidates": [
+          "keen"
+        ]
+      },
+      {
+        "blank": "P55#5",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P55#7",
+        "answer": "taxes",
+        "candidates": [
+          "taste",
+          "tanks",
+          "tasks"
+        ]
+      },
+      {
+        "blank": "P55#8",
+        "answer": "than",
+        "candidates": [
+          "thin",
+          "this",
+          "that",
+          "they",
+          "them",
+          "then"
+        ]
+      },
+      {
+        "blank": "P55#9",
+        "answer": "record",
+        "candidates": [
+          "recall",
+          "recede",
+          "recent"
+        ]
+      },
+      {
+        "blank": "P55#10",
+        "answer": "Over",
+        "candidates": [
+          "oven"
+        ]
+      },
+      {
+        "blank": "P56#1",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P56#3",
+        "answer": "in",
+        "candidates": [
+          "it",
+          "if",
+          "is"
+        ]
+      },
+      {
+        "blank": "P56#4",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P56#5",
+        "answer": "where",
+        "candidates": [
+          "whale",
+          "wheat",
+          "which",
+          "while",
+          "whole",
+          "white"
+        ]
+      },
+      {
+        "blank": "P56#6",
+        "answer": "slowly",
+        "candidates": [
+          "slower"
+        ]
+      },
+      {
+        "blank": "P56#8",
+        "answer": "particles",
+        "candidates": [
+          "partially"
+        ]
+      },
+      {
+        "blank": "P56#10",
+        "answer": "for",
+        "candidates": [
+          "fur",
+          "fir",
+          "fog",
+          "fly",
+          "few",
+          "far",
+          "fat"
+        ]
+      },
+      {
+        "blank": "P57#1",
+        "answer": "show",
+        "candidates": [
+          "shut",
+          "shed"
+        ]
+      },
+      {
+        "blank": "P57#2",
+        "answer": "those",
+        "candidates": [
+          "theme",
+          "throw",
+          "thumb",
+          "thorn",
+          "these",
+          "their",
+          "thing",
+          "there",
+          "three",
+          "think"
+        ]
+      },
+      {
+        "blank": "P57#4",
+        "answer": "their",
+        "candidates": [
+          "theme",
+          "throw",
+          "thumb",
+          "thorn",
+          "these",
+          "those",
+          "thing",
+          "there",
+          "three",
+          "think"
+        ]
+      },
+      {
+        "blank": "P57#5",
+        "answer": "often",
+        "candidates": [
+          "offer"
+        ]
+      },
+      {
+        "blank": "P57#7",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P57#8",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P57#9",
+        "answer": "anxiety",
+        "candidates": [
+          "anxious"
+        ]
+      },
+      {
+        "blank": "P58#1",
+        "answer": "some",
+        "candidates": [
+          "sort",
+          "soul",
+          "soup",
+          "soap",
+          "sole",
+          "song",
+          "soil",
+          "soon"
+        ]
+      },
+      {
+        "blank": "P58#2",
+        "answer": "it",
+        "candidates": [
+          "if",
+          "in",
+          "is"
+        ]
+      },
+      {
+        "blank": "P58#3",
+        "answer": "like",
+        "candidates": [
+          "limb",
+          "life",
+          "link",
+          "live",
+          "line"
+        ]
+      },
+      {
+        "blank": "P58#4",
+        "answer": "of",
+        "candidates": [
+          "or",
+          "on"
+        ]
+      },
+      {
+        "blank": "P58#5",
+        "answer": "particles",
+        "candidates": [
+          "partially"
+        ]
+      },
+      {
+        "blank": "P58#6",
+        "answer": "strike",
+        "candidates": [
+          "strain",
+          "strand",
+          "stress",
+          "strict",
+          "strive",
+          "stroke",
+          "stroll",
+          "strong"
+        ]
+      },
+      {
+        "blank": "P58#10",
+        "answer": "overlaps",
+        "candidates": [
+          "overturn",
+          "overcome"
+        ]
+      },
+      {
+        "blank": "P59#2",
+        "answer": "that",
+        "candidates": [
+          "thin",
+          "this",
+          "they",
+          "them",
+          "than",
+          "then"
+        ]
+      },
+      {
+        "blank": "P59#3",
+        "answer": "brain",
+        "candidates": [
+          "brass",
+          "breed",
+          "brick",
+          "brief",
+          "break",
+          "bring"
+        ]
+      },
+      {
+        "blank": "P59#4",
+        "answer": "truly",
+        "candidates": [
+          "treat",
+          "trunk",
+          "truth",
+          "tract",
+          "trend",
+          "trial",
+          "trail",
+          "tribe",
+          "trait",
+          "trick",
+          "troop",
+          "trade"
+        ]
+      },
+      {
+        "blank": "P59#5",
+        "answer": "on",
+        "candidates": [
+          "or",
+          "of"
+        ]
+      },
+      {
+        "blank": "P59#7",
+        "answer": "at",
+        "candidates": [
+          "an",
+          "as"
+        ]
+      },
+      {
+        "blank": "P59#8",
+        "answer": "same",
+        "candidates": [
+          "sack",
+          "sail",
+          "sale",
+          "save",
+          "sand"
+        ]
+      },
+      {
+        "blank": "P59#9",
+        "answer": "Instead",
+        "candidates": [
+          "insight",
+          "inspect",
+          "inspire",
+          "install",
+          "instant",
+          "insects"
+        ]
+      },
+      {
+        "blank": "P60#1",
+        "answer": "long",
+        "candidates": [
+          "lone",
+          "loom",
+          "load",
+          "look",
+          "lost",
+          "loss",
+          "lose"
+        ]
+      },
+      {
+        "blank": "P60#2",
+        "answer": "the",
+        "candidates": [
+          "tow",
+          "tin",
+          "tan",
+          "tip",
+          "tap",
+          "toe",
+          "tax",
+          "too",
+          "top",
+          "two"
+        ]
+      },
+      {
+        "blank": "P60#3",
+        "answer": "water",
+        "candidates": [
+          "wagon",
+          "waves",
+          "walls",
+          "waste"
+        ]
+      },
+      {
+        "blank": "P60#5",
+        "answer": "sand",
+        "candidates": [
+          "sack",
+          "sail",
+          "sale",
+          "save",
+          "same"
+        ]
+      },
+      {
+        "blank": "P60#6",
+        "answer": "and",
+        "candidates": [
+          "axe",
+          "ape",
+          "air",
+          "arm",
+          "ate",
+          "any",
+          "all",
+          "are",
+          "ant",
+          "ask",
+          "ago",
+          "age"
+        ]
+      },
+      {
+        "blank": "P60#8",
+        "answer": "where",
+        "candidates": [
+          "whale",
+          "wheat",
+          "which",
+          "while",
+          "whole",
+          "white"
+        ]
+      },
+      {
+        "blank": "P60#9",
+        "answer": "slows",
+        "candidates": [
+          "slide",
+          "slope",
+          "sloth",
+          "slave",
+          "slice",
+          "sleep"
+        ]
+      },
+      {
+        "blank": "P60#10",
+        "answer": "Many",
+        "candidates": [
+          "made",
+          "make",
+          "main",
+          "mark"
+        ]
+      }
+    ]
+  }
+}

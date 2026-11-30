@@ -351,3 +351,110 @@ body.is-practicing .toast { bottom: auto; top: calc(var(--safe-top) + 66px); }
   .w21-unit { padding: 9px 8px; }
   .w21-stat-grid { gap: 6px; }
 }
+
+/* ---------- 词汇 hub + 阅读填词 ---------- */
+.vocab-back { align-self: flex-start; min-height: var(--tap); padding: 6px 14px; margin-bottom: 12px; font-size: .9rem; }
+.vocab-grid { grid-template-columns: 1fr; }
+@media (min-width: 560px) { .vocab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cz-entry { width: 100%; min-height: 0; }
+.cz-goal { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 8px 0 14px; }
+.cz-mini { gap: 8px; }
+.cz-mini > div { display: grid; gap: 2px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--surface-2); }
+.cz-mini strong { font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.cz-subhead { font-size: .95rem; margin: 16px 0 8px; }
+.cz-type-row { display: grid; grid-template-columns: 4.2em 1fr 3em; align-items: center; gap: 10px; font-size: .86rem; min-height: 28px; }
+.cz-type-row strong { text-align: right; font-variant-numeric: tabular-nums; }
+.cz-type-bar { height: 8px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.cz-type-bar > span { display: block; height: 100%; background: var(--warm); border-radius: inherit; }
+.tag.cz-reached { color: var(--accent-ink); background: var(--accent); }
+.cz-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.cz-card { justify-content: flex-start; }
+.cz-passage { font-family: ui-serif, Georgia, serif; font-size: max(17px, 1.06rem); line-height: 2.35; overflow-wrap: break-word; margin: 4px 0 0; }
+.cz-sentence, .cz-word { font-family: ui-serif, Georgia, serif; font-size: max(18px, 1.15rem); line-height: 2.3; margin: 8px 0 0; }
+.cz-word { font-size: clamp(1.6rem, 7vw, 2.2rem); }
+.cz-static-slots { letter-spacing: .12em; color: var(--muted); }
+.cz-blank { display: inline-flex; align-items: baseline; white-space: nowrap; border-radius: 8px; }
+.cz-prefix { font-weight: 700; }
+.cz-slot { display: inline-block; white-space: nowrap; }
+.practice-card input.cz-input {
+  display: inline-block; vertical-align: baseline; margin: 0 0 0 1px; min-height: 0; height: 1.75em;
+  padding: 0 2px; border: 0; border-bottom: 2px solid var(--accent); border-radius: 4px 4px 0 0;
+  background: color-mix(in srgb, var(--accent-2) 45%, transparent); color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: max(16px, 1rem); letter-spacing: .05em;
+  box-sizing: content-box;
+}
+.cz-word input.cz-input { font-size: max(18px, 1.3rem); }
+.cz-input::placeholder { color: color-mix(in srgb, var(--muted) 70%, transparent); letter-spacing: .05em; }
+.cz-input:focus { outline: 2px solid var(--focus); outline-offset: 1px; }
+.cz-input:disabled { opacity: .45; }
+.cz-left { display: inline-block; vertical-align: super; margin-left: 1px; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: .6rem; line-height: 1; font-weight: 800; color: var(--muted); pointer-events: none; }
+.cz-blank.cz-ok input.cz-input { border-bottom-color: var(--accent); background: var(--accent-2); }
+.cz-blank.cz-bad input.cz-input { border-bottom-color: var(--danger); background: color-mix(in srgb, var(--danger) 14%, transparent); }
+.cz-meta { margin: 10px 0 0; }
+.cz-warn { color: var(--danger); margin: 0 0 10px; font-weight: 650; }
+.cz-score { font-size: 2.6rem; font-weight: 820; margin: 0 0 4px; font-variant-numeric: tabular-nums; }
+.cz-score small { font-size: 1rem; color: var(--muted); }
+.cz-answer { padding: 1px 3px; border-radius: 6px; white-space: nowrap; }
+.cz-answer sup { font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: .6rem; margin-left: 1px; color: var(--muted); }
+.cz-answer.cz-ok { background: var(--accent-2); }
+.cz-answer.cz-bad { background: color-mix(in srgb, var(--danger) 16%, transparent); }
+.cz-answer.cz-empty { background: var(--warm-soft); }
+.cz-answer strong { text-decoration: underline; text-underline-offset: 3px; }
+.cz-wrong-list { display: grid; gap: 10px; }
+.cz-wrong { border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 12px; }
+.cz-wrong p { margin: 0 0 6px; line-height: 1.5; overflow-wrap: anywhere; }
+.cz-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.cz-chip { min-height: 36px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: .84rem; font-weight: 650; }
+.cz-chip.on { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.cz-chip:disabled:not(.on) { opacity: .55; }
+.cz-pos { margin-bottom: 4px; }
+.cz-pos .cz-chip { min-height: var(--tap); }
+.tag.cz-type-semantic { color: var(--warm-ink); background: var(--warm-strong); }
+.tag.cz-type-form, .tag.cz-type-spelling { color: #7b482a; background: #f6e2cf; }
+:root[data-theme="dark"] .tag.cz-type-form, :root[data-theme="dark"] .tag.cz-type-spelling { color: #ffbf98; background: #432c20; }
+.tag.cz-type-unsure { color: var(--ink); background: var(--surface-2); border: 1px dashed var(--muted); }
+.cz-allright { color: var(--accent); font-weight: 750; }
+.cz-hint { color: var(--warm-strong); }
+.cz-result-line.ok strong { color: var(--accent); }
+.cz-result-line.bad strong { color: var(--danger); }
+@media (max-width: 379px) {
+  .cz-passage { font-size: 16.5px; line-height: 2.3; }
+}
+
+/* 解题助手: two big one-hand buttons first */
+.cz-big-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 520px) { .cz-big-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cz-big { display: grid; gap: 6px; text-align: left; min-height: 96px; padding: 18px 20px; border-radius: var(--radius-lg); border: 0; background: var(--accent); color: var(--accent-ink); box-shadow: var(--shadow); }
+.cz-big strong { font-size: 1.45rem; font-weight: 820; letter-spacing: -.01em; }
+.cz-big span { font-size: .88rem; line-height: 1.45; opacity: .92; }
+.cz-big.alt { background: var(--warm); color: var(--warm-ink); }
+.cz-big:active { transform: scale(.985); }
+.cz-helper-note { margin: 10px 2px 0; }
+.cz-top-note { flex: 1; text-align: center; }
+.cz-step-title { font-size: 1.25rem; margin: 0 0 10px; line-height: 1.4; }
+.cz-checks { margin: 0 0 12px; padding-left: 1.2em; line-height: 1.8; }
+.cz-clue { background: var(--surface-2); border-radius: var(--radius-sm); padding: 10px 12px; line-height: 1.6; }
+.cz-pos-big { margin: 6px 0 10px; }
+.cz-pos-big .cz-chip { min-height: 52px; padding: 6px 18px; font-size: 1rem; }
+.cz-stepper { display: grid; grid-template-columns: 52px 1fr 52px; gap: 8px; align-items: center; }
+.cz-stepper .button { min-height: 48px; padding: 0; font-size: 1.3rem; }
+.cz-stepper input { text-align: center; }
+.cz-link { border: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; min-height: 32px; padding: 0 4px; }
+.cz-hints { display: grid; gap: 8px; margin: 12px 0; }
+.cz-hints:empty { display: none; }
+.cz-hints p { margin: 0; padding: 10px 12px; border-left: 3px solid var(--warm); background: var(--warm-soft); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.6; overflow-wrap: anywhere; }
+:root[data-theme="dark"] .cz-hints p { background: color-mix(in srgb, var(--warm) 18%, var(--surface)); }
+.cz-checklist { display: grid; gap: 8px; margin-top: 8px; }
+.cz-form-options .option { font-family: ui-serif, Georgia, serif; font-size: 1.1rem; display: flex; align-items: center; gap: 10px; }
+.cz-book { display: grid; gap: 8px; }
+.cz-book-row { display: flex; gap: 10px; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 10px; }
+.cz-book-main { min-width: 0; }
+.cz-book-main .cz-tags { margin-top: 4px; }
+.cz-book-add { flex: none; min-height: var(--tap); padding: 6px 12px; font-size: .85rem; }
+.cz-transfer summary { cursor: pointer; display: grid; gap: 2px; min-height: var(--tap); list-style: none; }
+.cz-transfer summary::-webkit-details-marker { display: none; }
+.cz-transfer summary::after { content: "展开 ▾"; font-size: .78rem; color: var(--muted); }
+.cz-transfer[open] summary::after { content: "收起 ▴"; }
+.cz-card textarea { margin-top: 0; resize: vertical; }
+.practice-card .field input:not([type="checkbox"]), .practice-card .field select, .practice-card .field textarea { margin-top: 0; }

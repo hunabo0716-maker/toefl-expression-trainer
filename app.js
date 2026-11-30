@@ -16,7 +16,10 @@
   let session = null;
   let installPrompt = null;
   let words21 = null; // 21天单词 module (separate data file and storage key)
-  const ROUTES = ["today", "library", "words", "saved", "me"];
+  let cloze = null; // 阅读填词 module (separate data file and storage key)
+  const ROUTES = ["today", "library", "vocab", "words", "cloze", "saved", "me"];
+  const VOCAB_ROUTES = ["vocab", "words", "cloze"];
+  const isPracticingAny = () => Boolean(session || words21?.isPracticing() || cloze?.isPracticing());
 
   const defaultState = {
     version: 1,
@@ -162,7 +165,7 @@
 
   function syncNav() {
     document.querySelectorAll(".nav-item").forEach((button) => {
-      const active = button.dataset.route === route;
+      const active = button.dataset.route === route || (button.dataset.route === "vocab" && VOCAB_ROUTES.includes(route));
       button.classList.toggle("active", active);
       if (active) button.setAttribute("aria-current", "page"); else button.removeAttribute("aria-current");
     });
@@ -187,17 +190,51 @@
   }
 
   function renderRoute() {
-    const titles = { today: "今日", library: "表达", words: "21天单词", saved: "难点与收藏", me: "我的" };
+    const titles = { today: "今日", library: "表达", vocab: "词汇", words: "21天单词", cloze: "阅读填词 · 解题助手", saved: "难点与收藏", me: "我的" };
     pageTitle.textContent = titles[route];
     const eyebrow = document.querySelector(".topbar .eyebrow");
-    if (eyebrow) eyebrow.textContent = route === "words" ? `21 个 Unit · ${words21?.count?.toLocaleString("en-US") || "2,134"} 词 · 英文认中文` : "共同认可版 v4 · 348 条";
+    const eyebrows = {
+      vocab: "21天单词 · 阅读填词",
+      words: `21 个 Unit · ${words21?.count?.toLocaleString("en-US") || "2,134"} 词 · 英文认中文`,
+      cloze: "Complete the Words · 练习与复盘辅助",
+    };
+    if (eyebrow) eyebrow.textContent = eyebrows[route] || "共同认可版 v4 · 348 条";
     if (route === "today") renderToday();
     if (route === "library") renderLibrary();
     if (route === "saved") renderSaved();
     if (route === "me") renderMe();
     if (route === "words") {
       if (words21) words21.render(); else app.innerHTML = `<div class="card empty">21天单词数据未加载，请联网刷新一次。</div>`;
+      addVocabBack();
     }
+    if (route === "cloze") {
+      if (cloze) cloze.render(); else app.innerHTML = `<div class="card empty">阅读填词数据未加载，请联网刷新一次。</div>`;
+      addVocabBack();
+    }
+    if (route === "vocab") renderVocab();
+  }
+
+  function addVocabBack() {
+    app.insertAdjacentHTML("afterbegin", `<button class="button ghost vocab-back" id="vocab-back" type="button"><span aria-hidden="true">‹</span> 词汇</button>`);
+    document.querySelector("#vocab-back").addEventListener("click", () => setRoute("vocab"));
+  }
+
+  function vocabCards() {
+    return `${cloze ? cloze.entryCard() : ""}${words21 ? words21.entryCard() : ""}`;
+  }
+
+  function bindVocabCards() {
+    document.querySelector("#w21-entry")?.addEventListener("click", () => setRoute("words"));
+    document.querySelector("#cz-entry")?.addEventListener("click", () => setRoute("cloze"));
+  }
+
+  function renderVocab() {
+    app.innerHTML = `
+      <div class="stack">
+        <section class="card"><h2>词汇</h2><p class="small muted" style="margin:6px 0 0">阅读填词 · 解题助手：做题卡住时一步步提示，做完把错题录进来按类型补练。21天单词练英文认中文。两者进度分开保存。</p></section>
+        <div class="mode-grid vocab-grid">${vocabCards()}</div>
+      </div>`;
+    bindVocabCards();
   }
 
   function renderToday() {
@@ -222,7 +259,7 @@
           <div class="section-head"><h2 id="special-title">专项加练</h2><span class="small muted">每次 10 题 · 用于加练，不改变正式进度</span></div>
           <div class="mode-grid">${Object.keys(SPECIAL_MODES).map(modeCard).join("")}</div>
         </section>
-        ${words21 ? words21.entryCard() : ""}
+        ${words21 || cloze ? `<section aria-labelledby="vocab-title"><div class="section-head"><h2 id="vocab-title">词汇</h2><span class="small muted">进度独立保存</span></div><div class="mode-grid vocab-grid">${vocabCards()}</div></section>` : ""}
         <section class="grid-2">
           <div class="card metric"><span class="metric-label">已学</span><strong class="metric-value">${current.learned.length}<small> / 348</small></strong></div>
           <div class="card metric"><span class="metric-label">真正会用</span><strong class="metric-value">${current.usable.length}</strong></div>
@@ -243,7 +280,7 @@
       </div>`;
     document.querySelector("#start-session").addEventListener("click", () => startSession());
     document.querySelectorAll("[data-special]").forEach((button) => button.addEventListener("click", () => startSpecial(button.dataset.special)));
-    document.querySelector("#w21-entry")?.addEventListener("click", () => setRoute("words"));
+    bindVocabCards();
   }
 
   function queuePreviewRow(label, value, note) {
@@ -415,6 +452,7 @@
           <div class="button-row"><button class="button secondary" id="export-data" type="button">导出备份</button><input id="import-data" class="sr-only file-input" type="file" accept="application/json,.json" /><label class="button secondary" for="import-data">导入备份</label></div>
           <button class="button danger full" id="reset-data" type="button">清除表达进度（348 条）</button>
           <button class="button danger full" id="reset-words21" type="button" ${words21 ? "" : "disabled"}>清除 21天单词进度</button>
+          <button class="button danger full" id="reset-cloze" type="button" ${cloze ? "" : "disabled"}>清除阅读填词进度</button>
           <p class="small muted">数据版本 ${escapeHtml(DATA.version)} · ${DATA.cards.length} 条。Safari 与主屏幕应用的存储可能分开，请固定从主屏幕图标进入。</p>
         </section>
       </div>`;
@@ -435,7 +473,7 @@
     document.querySelector("#export-data").addEventListener("click", exportData);
     document.querySelector("#import-data").addEventListener("change", importData);
     document.querySelector("#reset-data").addEventListener("click", () => {
-      if (!confirm("确定清除 348 条表达的学习进度、收藏和设置吗？21天单词不受影响。导出备份后仍可恢复。")) return;
+      if (!confirm("确定清除 348 条表达的学习进度、收藏和设置吗？21天单词和阅读填词不受影响。导出备份后仍可恢复。")) return;
       state = cloneDefault();
       saveState();
       applyTheme();
@@ -447,6 +485,12 @@
       words21.reset();
       renderMe();
       showToast("21天单词进度已清除");
+    });
+    document.querySelector("#reset-cloze").addEventListener("click", () => {
+      if (!cloze || !confirm("确定清除阅读填词的全部进度、错词和统计吗？表达和 21天单词不受影响。导出备份后仍可恢复。")) return;
+      cloze.reset();
+      renderMe();
+      showToast("阅读填词进度已清除");
     });
   }
 
@@ -915,6 +959,7 @@
     saveState();
     const backup = { app: "TOEFL 表达训练", dataVersion: DATA.version, exportedAt: new Date().toISOString(), state };
     if (words21) backup.words21 = words21.exportState();
+    if (cloze) backup.cloze = cloze.exportState();
     const blob = new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" });
     const link = document.createElement("a");
     link.href = URL.createObjectURL(blob);
@@ -930,10 +975,14 @@
     try {
       const parsed = JSON.parse(await file.text());
       if (parsed.app !== "TOEFL 表达训练" || !parsed.state?.progress) throw new Error("格式不匹配");
-      // Older backups have no words21 field: the 21天单词 progress on this device is left untouched.
+      // Older backups have no words21 / cloze field: that progress on this device is left untouched.
+      // Validate the cloze part before writing anything, so a bad file changes nothing.
+      if (parsed.cloze && cloze) cloze.validate(parsed.cloze);
       if (parsed.words21 && words21) words21.importState(parsed.words21);
+      if (parsed.cloze && cloze) cloze.importState(parsed.cloze);
       state = { ...cloneDefault(), ...parsed.state, settings: { ...defaultState.settings, ...(parsed.state.settings || {}) } };
-      saveState(); applyTheme(); renderMe(); showToast(parsed.words21 ? "备份已导入（含 21天单词）" : "备份已导入");
+      const extras = [parsed.words21 && words21 ? "21天单词" : "", parsed.cloze && cloze ? "阅读填词" : ""].filter(Boolean);
+      saveState(); applyTheme(); renderMe(); showToast(extras.length ? `备份已导入（含 ${extras.join("、")}）` : "备份已导入");
     } catch (error) {
       showToast(`导入失败：${error.message}`);
     }
@@ -999,7 +1048,7 @@
     let reloading = false;
     navigator.serviceWorker.addEventListener("controllerchange", () => {
       if (!hadController || reloading) return;
-      if (session || words21?.isPracticing()) { showToast("新版本已就绪，退出练习后刷新即可"); return; }
+      if (isPracticingAny()) { showToast("新版本已就绪，退出练习后刷新即可"); return; }
       reloading = true;
       location.reload();
     });
@@ -1018,7 +1067,13 @@
     openLayer: openPracticeLayer, closeLayer: closePracticeLayer, restoreFocus: restoreFocusAfterPractice,
     rerender: () => renderRoute(),
   }) || null;
-  window.addEventListener("hashchange", () => { const next = location.hash.slice(1) || "today"; if (next !== route && !session && !words21?.isPracticing()) setRoute(next); });
+  cloze = window.ClozePage?.create({
+    app, practiceLayer, dialog, escapeHtml, showToast, announce, todayKey,
+    openLayer: openPracticeLayer, closeLayer: closePracticeLayer, restoreFocus: restoreFocusAfterPractice,
+    rerender: () => renderRoute(),
+    getExamDate: () => state.settings.examDate || "",
+  }) || null;
+  window.addEventListener("hashchange", () => { const next = location.hash.slice(1) || "today"; if (next !== route && !isPracticingAny()) setRoute(next); });
   applyTheme();
   const initialRoute = location.hash.slice(1);
   if (ROUTES.includes(initialRoute) && initialRoute !== "today") { route = initialRoute; syncNav(); }
